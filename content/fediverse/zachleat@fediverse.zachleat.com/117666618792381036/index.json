@@ -1,7 +1,18 @@
 {
 	"counts": {
-		"likes": 22,
-		"reposts": 3,
+		"likes": 36,
+		"reposts": 10,
+		"comments": 1,
 		"via": "fediverse"
-	}
+	},
+	"comments": [
+		{
+			"id": "117700972987499020",
+			"parentId": 0,
+			"url": "https://mstdn.social/@epithumia/117700972973298818",
+			"private": true,
+			"date": "2026-11-29T17:45:19.000Z",
+			"via": "fediverse"
+		}
+	]
 }
