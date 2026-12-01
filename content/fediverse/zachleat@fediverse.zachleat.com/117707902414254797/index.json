@@ -1,0 +1,35 @@
+{
+	"comments": [
+		{
+			"id": "117707950243252379",
+			"parentId": 0,
+			"url": "https://mastodon.social/@ichris/117707950125530265",
+			"author": {
+				"name": "Chris Enns",
+				"url": "https://mastodon.social/@ichris",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/287/635/653/787/859/original/2660a0aa8db13861.jpeg"
+			},
+			"date": "2026-11-30T23:19:41.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> $100 whole American dollars?!</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117707957655068444",
+			"parentId": "117707950243252379",
+			"url": "https://fediverse.zachleat.com/@zachleat/117707957655068444",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-11-30T23:21:36.836Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@ichris\" class=\"u-url mention\">@<span>ichris</span></a></span> not sure how easy migration is but 100 sites = $10k!</p>",
+			"via": "fediverse"
+		}
+	],
+	"counts": {
+		"likes": 2,
+		"comments": 1,
+		"via": "fediverse"
+	}
+}
