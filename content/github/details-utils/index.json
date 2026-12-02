@@ -2,6 +2,9 @@
 	"counts": {
 		"stars": 272,
 		"forks": 14,
+		"issues": 5,
+		"pullRequests": 3,
+		"openIssues": 3,
 		"via": "github"
 	}
 }

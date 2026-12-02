@@ -1,0 +1,35 @@
+{
+	"comments": [
+		{
+			"id": "117711937019614274",
+			"parentId": 0,
+			"url": "https://front-end.social/@sturobson/117711936991542911",
+			"author": {
+				"name": "Stu Robson",
+				"url": "https://front-end.social/@sturobson",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/293/080/951/366/767/original/890b671ce87c51ca.jpeg"
+			},
+			"date": "2026-12-01T16:13:36.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> don't Bogart that can man</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117711984148215108",
+			"parentId": "117711937019614274",
+			"url": "https://fediverse.zachleat.com/@zachleat/117711984148215108",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-01T16:25:36.245Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://front-end.social/@sturobson\" class=\"u-url mention\">@<span>sturobson</span></a></span> woff, woff, pass</p>",
+			"via": "fediverse"
+		}
+	],
+	"counts": {
+		"likes": 5,
+		"comments": 1,
+		"via": "fediverse"
+	}
+}
