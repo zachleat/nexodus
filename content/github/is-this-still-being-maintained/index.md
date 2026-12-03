@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::zachleat/is-this-still-being-maintained
   type: github
   url: https://github.com/zachleat/is-this-still-being-maintained
-  importHash: efdb8aba726b1dbf
+  importHash: 78ef6f77e5d7923f
 ---
 # is-this-still-being-maintained
 
@@ -69,7 +69,8 @@ Options:
     "downloadsPeriod": "last-month",          // last-day | last-week | last-month
     "cacheDuration": "1h",                    // disk cache TTL: "1h", "1d", "60s", etc.
     "outputDir": "docs",                      // directory for report.json
-    "concurrency": 8
+    "concurrency": 8,
+    "pprFrameworks": ["11ty"]                 // prototype-pollution-report frameworks (see Security)
   },
 
   "scoring": { /* see below */ }
@@ -166,6 +167,8 @@ Why this rather than GitHub's Dependabot alerts:
 -   **It measures what consumers install.** npm doesn't ship lockfiles for dependencies, so a consumer of your library resolves fresh — the published tree is what actually reaches them. (Dependabot instead scans _your repo's_ lockfile, which mostly reflects your own dev environment.)
 -   **Runtime only by construction** — a published tree has no devDependencies, so there's nothing to filter out.
 -   **npm packages only** — templates, unpublished repos, and docs sites report `null` and get no security signal.
+
+When [prototype-pollution-report](https://ppr.zachleat.dev/api/index.json) audited the same stable version within the last 2 days, its real `npm audit` total replaces the deps.dev count, and `auditSource` records which was used (`"ppr"` or `"deps.dev"`).
 
 `prereleaseVulnerabilities` is the same count for `prereleaseVersion`, the highest-semver prerelease ahead of `latest` (otherwise `null`), and isn't scored. That same prerelease sets `prerelease: true` and supplies `description`.
 
