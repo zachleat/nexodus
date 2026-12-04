@@ -14,7 +14,7 @@ metadata:
   uuid: 11ty/import::github::11ty/font-awesome-plugin
   type: github
   url: https://github.com/11ty/font-awesome-plugin
-  importHash: eb368196c621c416
+  importHash: c3dc7569387305f9
 ---
 # `@11ty/font-awesome`
 
@@ -31,10 +31,6 @@ _**Requires Eleventy v3.0.1 or newer.**_
 -   Driven via HTML: copy HTML directly from the Font Awesome docs (e.g. `<i class="fa-regular fa-user"></i>`).
 -   SVG-only. No additional CSS or JavaScript is added.
 -   Optimized: Using an icon more than once will de-duplicate the SVG code for you and only include it once.
-
-### Not yet supported
-
--   Animation classes
 
 ## Usage
 
@@ -86,6 +82,10 @@ symbol {
 	overflow: visible;
 }
 ```
+
+### Utility classes
+
+Font Awesome [styling classes](https://docs.fontawesome.com/web/style) (e.g. `fa-2x`, `fa-spin`, `fa-rotate-90`) are kept on the `<svg>`, but you’ll need to bundle the upstream CSS for this from `@fortawesome/fontawesome-svg-core/styles.css`.
 
 ### Advanced Usage
 
