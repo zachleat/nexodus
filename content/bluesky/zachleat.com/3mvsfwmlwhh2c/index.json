@@ -1,6 +1,35 @@
 {
 	"counts": {
-		"likes": 7,
+		"likes": 8,
+		"comments": 1,
 		"via": "bluesky"
-	}
+	},
+	"comments": [
+		{
+			"id": "at://did:plc:mxhlo4b7eonbvk4nceq3g4wi/app.bsky.feed.post/3n3rlzpj7a22k",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/violetro.se/post/3n3rlzpj7a22k",
+			"author": {
+				"name": "Violet",
+				"url": "https://bsky.app/profile/violetro.se",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:mxhlo4b7eonbvk4nceq3g4wi/bafkreicpqfz3aiq2spk7ttbmzluhn7xrpf5jcyw652ii7y4xdpiaiiafpm"
+			},
+			"date": "2026-12-03T15:34:38.457Z",
+			"content": "<p>I've been looking for exactly this; love it, and love how simple the code is! 💜💜💜</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n3rne6r4ek23",
+			"parentId": "at://did:plc:mxhlo4b7eonbvk4nceq3g4wi/app.bsky.feed.post/3n3rlzpj7a22k",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n3rne6r4ek23",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-03T15:58:23.731Z",
+			"content": "<p>yay! I love to hear this!</p>",
+			"via": "bluesky"
+		}
+	]
 }

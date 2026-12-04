@@ -1,0 +1,23 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n3s7kgty522a",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/zachleat.com/post/3n3s7kgty522a",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-03T21:24:00.893Z",
+			"content": "<p>but you can go with <a href=\"https://www.zachleat.com/web/snow-fall/\">www.zachleat.com/web/snow-fall/</a> if you want — it’s still there</p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 9,
+		"reposts": 1,
+		"comments": 1,
+		"via": "bluesky"
+	}
+}
