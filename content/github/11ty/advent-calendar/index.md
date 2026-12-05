@@ -10,10 +10,11 @@ metadata:
   name: 11ty/advent-calendar
   language: JavaScript
   license: MIT
+  homepage: https://advent-calendar-11ty.vercel.app
   uuid: 11ty/import::github::11ty/advent-calendar
   type: github
   url: https://github.com/11ty/advent-calendar
-  importHash: 4bd4ac96db87a351
+  importHash: c40a9b0c50222567
 ---
 # @11ty/advent-calendar
 
@@ -50,11 +51,14 @@ The `src` attribute on `<advent-container>` can point to a static JSON file:
 ```
 {
   "doors": [
-    { "day": 1, "brand": "build-awesome", "html": "<h2>Day one</h2>", "confetti": "🎉" },
-    { "day": 2, "html": "<h2>Day two</h2>" }
+    { "day": 1, "unlock": "2026-12-01T00:00-06:00", "brand": "build-awesome", "html": "<h2>Day one</h2>", "confetti": "🎉" },
+    { "day": 2, "unlock": "2026-12-02T00:00-06:00", "html": "<h2>Day two</h2>" },
+    { "day": 3, "unlock": "2026-12-03T00:00-06:00" }
   ]
 }
 ```
+
+`unlock` is optional and overrides the matching door's `unlock` in the markup. Doors are never created from the JSON.
 
 ## License
 
