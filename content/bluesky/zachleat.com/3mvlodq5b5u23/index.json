@@ -189,7 +189,7 @@
 			"author": {
 				"name": "alan",
 				"url": "https://bsky.app/profile/al9000.com",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:hehia4csii5iipebsgolxxal/bafkreibuagb55i3bp36un4ljcarzdeus4id3hgmyrrwj2d7lrpdd6t4hiq"
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:hehia4csii5iipebsgolxxal/bafkreif3oyre5ryu7gml6bvjk4mue6i5t4cv6e6lgnk34qrpjomh776nn4"
 			},
 			"date": "2026-09-16T17:35:27.843Z",
 			"content": "<p>I definitely read it as 325kb shipped to browser. I get both numbers are worth considering, but if I'm only gonna get one, I want the one that impacts the folks using my site over the one during dev.</p>\n<p>(in this case just the fact that you can remove it is cool enough for me regardless of size impact)</p>",
