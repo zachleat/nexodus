@@ -418,18 +418,23 @@ more.addEventListener("click", showMore);`;
 	.post-source--letterboxd { --accent: var(--letterboxd); }
 	.post-source--hackernews { --accent: var(--hackernews); }
 	.post-source--blog { --accent: var(--blog); }
-	/* Service tint fading to the surface, and a second stripe beside the primary source border for cross-posts */
-	.post { background: linear-gradient(to right, color-mix(in srgb, var(--service, var(--surface)) 2%, var(--surface)), var(--surface)); }
-	.post.post--crosspost { background: linear-gradient(to right, color-mix(in srgb, var(--service) 2%, var(--surface)), color-mix(in srgb, var(--crosspost-accent) 2%, var(--surface))); box-shadow: inset 1px 0 0 var(--surface), inset 4px 0 0 var(--crosspost-accent), var(--card-shadow); }
+	/* Service-tinted border, blending into the second service color for cross-posts */
+	.post {
+		--border-start: color-mix(in srgb, var(--service, var(--border)) 60%, var(--border));
+		--border-end: var(--border-start);
+		border: 2px solid transparent;
+		background: linear-gradient(var(--surface)) padding-box, linear-gradient(to right, var(--border-start), var(--border-end)) border-box;
+	}
+	.post.post--crosspost { --border-end: color-mix(in srgb, var(--crosspost-accent) 60%, var(--border)); }
 	.post-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
-	.post.post--bluesky { --service: var(--bluesky); border-left: 3px solid var(--bluesky); }
-	.post.post--fediverse { --service: var(--fediverse); border-left: 3px solid var(--fediverse); }
-	.post.post--github { --service: var(--github); border-left: 3px solid var(--github); }
-	.post.post--npm { --service: var(--npm); border-left: 3px solid var(--npm); }
-	.post.post--youtube { --service: var(--youtube); border-left: 3px solid var(--youtube); }
-	.post.post--letterboxd { --service: var(--letterboxd); border-left: 3px solid var(--letterboxd); }
-	.post.post--hackernews { --service: var(--hackernews); border-left: 3px solid var(--hackernews); }
-	.post.post--blog { --service: var(--blog); border-left: 3px solid var(--blog); }
+	.post.post--bluesky { --service: var(--bluesky); }
+	.post.post--fediverse { --service: var(--fediverse); }
+	.post.post--github { --service: var(--github); }
+	.post.post--npm { --service: var(--npm); }
+	.post.post--youtube { --service: var(--youtube); }
+	.post.post--letterboxd { --service: var(--letterboxd); }
+	.post.post--hackernews { --service: var(--hackernews); }
+	.post.post--blog { --service: var(--blog); }
 	.post-title { margin: .5rem 0 0; font-size: 1.1rem; }
 	.post-title a { color: inherit; text-decoration: none; }
 	.post-title svg { height: 1em; overflow: visible; vertical-align: -.125em; margin-right: .35em; }
