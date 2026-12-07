@@ -1,10 +1,11 @@
 {
 	"counts": {
 		"stars": 50,
-		"forks": 26,
+		"forks": 27,
 		"issues": 1004,
-		"pullRequests": 65,
+		"pullRequests": 66,
 		"openIssues": 5,
+		"openPullRequests": 1,
 		"via": "github"
 	}
 }
