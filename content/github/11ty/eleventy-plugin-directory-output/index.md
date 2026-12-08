@@ -18,7 +18,7 @@ metadata:
   uuid: 11ty/import::github::11ty/eleventy-plugin-directory-output
   type: github
   url: https://github.com/11ty/eleventy-plugin-directory-output
-  importHash: 112cbf340c158557
+  importHash: df2e157d63ecfcb6
 tags:
   - eleventy
   - eleventy-plugin
@@ -64,14 +64,20 @@ Sample output from `eleventy-base-blog`:
 
 -   _This is a plugin for the [Eleventy static site generator](https://www.11ty.dev/)._
 -   Find more [Eleventy plugins](https://www.11ty.dev/docs/plugins/).
--   Please star [Eleventy on GitHub](https://github.com/11ty/eleventy/), follow [@eleven\_ty](https://twitter.com/eleven_ty) on Twitter, and support [11ty on Open Collective](https://opencollective.com/11ty)
-
-[![npm Version](eleventy-plugin-directory-outp-dNP3MatHSVM2.svg)](https://www.npmjs.com/package/@11ty/eleventy-plugin-directory-output) [![GitHub issues](eleventy-plugin-directory-outp-pJWcQ4xwrSss.svg)](https://github.com/11ty/eleventy-plugin-directory-output/issues)
+-   Please star [Eleventy on GitHub](https://github.com/11ty/eleventy/) and support [11ty on Open Collective](https://opencollective.com/11ty)
 
 ## Installation
 
 ```
 npm install @11ty/eleventy-plugin-directory-output
 ```
+
+## Options
+
+-   `columns.filesize`: `false` hides the file size column.
+-   `columns.benchmark`: `false` hides the benchmark column.
+-   `warningFileSize`: file size in bytes above which a size is shown in yellow (default `400 * 1000`).
+-   `maxDepth`: number of directory levels to show (the output directory is level 1); deeper directories are summarized in a single row.
+-   `sort`: comparator callback for entries in the same directory, each with `name`, `type` (`"file"` or `"directory"`), `size`, `time` and `count` (e.g. `(a, b) => b.size - a.size` for largest first).
 
 _[The full `eleventy-plugin-directory-output` documentation is on 11ty.dev](https://www.11ty.dev/docs/plugins/directory-output/)._

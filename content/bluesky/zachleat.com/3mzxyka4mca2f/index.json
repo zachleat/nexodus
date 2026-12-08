@@ -6,8 +6,7 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3mzxz4bpmp22a",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreigol36dic7ayfuwyurtummesuke3j7zux3k5xs6db6u24anhkmcxe"
+				"url": "https://bsky.app/profile/lavalva.dev"
 			},
 			"date": "2026-11-10T17:54:18.468Z",
 			"content": "<p>This is referencing this discussion?</p>\n<p>I agree the definition is hazy and the \"etc\" here carries a lot of weight, but I'd expect that for the purposes of these e18e benchmarks the first four items listed in this message are requirements</p>\n<p><a href=\"https://bsky.app/profile/43081j.com/post/3mzxtoirmck24\">bsky.app/profile/4308...</a></p>\n<p><a href=\"https://bsky.app/profile/43081j.com/post/3mzxtoirmck24\">Quoted post</a></p>",
@@ -105,8 +104,7 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3mzy2fzkacc2a",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreigol36dic7ayfuwyurtummesuke3j7zux3k5xs6db6u24anhkmcxe"
+				"url": "https://bsky.app/profile/lavalva.dev"
 			},
 			"date": "2026-11-10T18:17:39.190Z",
 			"content": "<p>Again it's fuzzy! But yes, on-request architecture is probably the easiest practical requirement to point to</p>",
@@ -256,8 +254,7 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3mzy6tbepz22m",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreigol36dic7ayfuwyurtummesuke3j7zux3k5xs6db6u24anhkmcxe"
+				"url": "https://bsky.app/profile/lavalva.dev"
 			},
 			"date": "2026-11-10T19:36:38.572Z",
 			"content": "<p>Haha me too. From what I understand <a href=\"https://bsky.app/profile/did:plc:rnqol7ddqwydvhnxhe6xhlml\">@solidjs.com</a> is moving away from this definition as they absorb SolidStart into core, maybe the rest of the industry can follow!</p>",
@@ -498,8 +495,7 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3mzykl5pses2q",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreigol36dic7ayfuwyurtummesuke3j7zux3k5xs6db6u24anhkmcxe"
+				"url": "https://bsky.app/profile/lavalva.dev"
 			},
 			"date": "2026-11-10T23:06:51.207Z",
 			"content": "<p>It is an arbitrary line that they chose, but I agree that there is a difference between the frameworks they evaluated and static site generators</p>\n<p>Whether \"metaframeworks\" is the right terminology is another question, but 11ty &amp; Remix are apples &amp; oranges from my perspective</p>",
@@ -537,8 +533,7 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3mzyqwqyj2c2s",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreigol36dic7ayfuwyurtummesuke3j7zux3k5xs6db6u24anhkmcxe"
+				"url": "https://bsky.app/profile/lavalva.dev"
 			},
 			"date": "2026-11-11T01:00:42.965Z",
 			"content": "<p>The biggest and most obvious gap is on-request architecture, but there are a number of features that client-heavy frameworks have which can't be accomplished in a static site or even in a php app</p>\n<p>Most sites don't need those features, but my hunch is people choose these tools in case one day they do</p>",
@@ -550,8 +545,7 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3mzyqwrf3fc2s",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreigol36dic7ayfuwyurtummesuke3j7zux3k5xs6db6u24anhkmcxe"
+				"url": "https://bsky.app/profile/lavalva.dev"
 			},
 			"date": "2026-11-11T01:00:42.966Z",
 			"content": "<p>Persistent state across navigations (video player, chat UI) is the one people always point to, most apps never need it but \"what if one day? 🙄\"</p>",
@@ -563,8 +557,7 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3mzyr3drtis2s",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreigol36dic7ayfuwyurtummesuke3j7zux3k5xs6db6u24anhkmcxe"
+				"url": "https://bsky.app/profile/lavalva.dev"
 			},
 			"date": "2026-11-11T01:03:16.888Z",
 			"content": "<p>The other **big** difference is that what e18e is calling metaframeworks use a single component model across the server-client boundary, which enables things like end-to-end type safety</p>",
@@ -740,8 +733,7 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3n22ciygutc2o",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreigol36dic7ayfuwyurtummesuke3j7zux3k5xs6db6u24anhkmcxe"
+				"url": "https://bsky.app/profile/lavalva.dev"
 			},
 			"date": "2026-11-11T15:47:48.104Z",
 			"content": "<p>This is the important place where PHP isn't a metaframework<br>\n<a href=\"https://bsky.app/profile/lavalva.dev/post/3mzyr3drtis2s\">bsky.app/profile/lava...</a></p>\n<p><a href=\"https://bsky.app/profile/lavalva.dev/post/3mzyr3drtis2s\">Quoted post</a></p>",
@@ -753,8 +745,7 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3n22cycpmuk2o",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreigol36dic7ayfuwyurtummesuke3j7zux3k5xs6db6u24anhkmcxe"
+				"url": "https://bsky.app/profile/lavalva.dev"
 			},
 			"date": "2026-11-11T15:56:22.195Z",
 			"content": "<p>Valid nitpick! My wording could have been better, but a typesafe API isn't the **only** requirement for end-to-end type safety. Full type safety includes typed middlewares, routes, potentially session storage. Not every \"metaframework\" has all of these but they are categorically capable of them</p>",

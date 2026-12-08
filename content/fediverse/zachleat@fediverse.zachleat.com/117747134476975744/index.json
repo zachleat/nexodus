@@ -70,12 +70,90 @@
 			"date": "2026-12-07T21:47:21.000Z",
 			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> service workers of the world unite; you have nothing to lose but your prototype chains</p>",
 			"via": "fediverse"
+		},
+		{
+			"id": "117748523081906688",
+			"parentId": 0,
+			"url": "https://carhenge.club/@mattdsteele/117748523015687339",
+			"author": {
+				"name": "Matt Steele",
+				"url": "https://carhenge.club/@mattdsteele",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/338/334/706/297/788/original/78498de2d2efca88.png"
+			},
+			"date": "2026-12-08T03:17:55.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> did you read that in the commonjs manifesto</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117748528436034435",
+			"parentId": "117747225233735949",
+			"url": "https://carhenge.club/@mattdsteele/117748528342816255",
+			"author": {
+				"name": "Matt Steele",
+				"url": "https://carhenge.club/@mattdsteele",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/338/334/706/297/788/original/78498de2d2efca88.png"
+			},
+			"date": "2026-12-08T03:19:16.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@sil\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>sil</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> I hear “Web Workers Of The World, Unite” was the alt title for <span class=\"h-card\" translate=\"no\"><a href=\"https://follow.ethanmarcotte.com/@beep\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>beep</span></a></span>’s book</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117749107679188955",
+			"parentId": 0,
+			"url": "https://mastodon.social/@pcdevil/117749107276687243",
+			"author": {
+				"name": "👾 Attila Gonda",
+				"url": "https://mastodon.social/@pcdevil",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/346/857/288/123/117/original/40a30bc1b01cd710.jpg"
+			},
+			"date": "2026-12-08T05:46:30.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> on the other hand, ECMAScript modules are the profiterole of JavaScript</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117751262282492151",
+			"parentId": "117749107679188955",
+			"url": "https://fediverse.zachleat.com/@zachleat/117751262282492151",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-08T14:54:33.011Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@pcdevil\" class=\"u-url mention\">@<span>pcdevil</span></a></span> let them parse cake!!</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117751266026743272",
+			"parentId": "117748523081906688",
+			"url": "https://fediverse.zachleat.com/@zachleat/117751266026743272",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-08T14:55:30.144Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://carhenge.club/@mattdsteele\" class=\"u-url mention\">@<span>mattdsteele</span></a></span> commonmarx is a strongly defined, highly compatible specification of marxdown</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117751451845350065",
+			"parentId": "117751262282492151",
+			"url": "https://mastodon.social/@pcdevil/117751449524397391",
+			"author": {
+				"name": "👾 Attila Gonda",
+				"url": "https://mastodon.social/@pcdevil",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/346/857/288/123/117/original/40a30bc1b01cd710.jpg"
+			},
+			"date": "2026-12-08T15:42:10.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> and AMD will be the cherry on top 🍒</p>",
+			"via": "fediverse"
 		}
 	],
 	"counts": {
-		"likes": 11,
+		"likes": 16,
 		"reposts": 2,
-		"comments": 3,
+		"comments": 5,
 		"via": "fediverse"
 	}
 }

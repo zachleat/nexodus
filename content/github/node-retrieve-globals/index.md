@@ -15,13 +15,15 @@ metadata:
   uuid: 11ty/import::github::zachleat/node-retrieve-globals
   type: github
   url: https://github.com/zachleat/node-retrieve-globals
-  importHash: 0f915d955d69a3d6
+  importHash: a1f4676d639580c3
 ---
 # node-retrieve-globals
 
+> \[!IMPORTANT\] This project is superseded by: [`import-module-string`](https://github.com/zachleat/import-module-string).
+
 Execute a string of JavaScript using Node.js and return the global variable values and functions.
 
--   Supported on Node.js 16 and newer.
+-   Supported on Node.js 18 and newer.
 -   Uses `var`, `let`, `const`, `function`, Array and Object [destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment).
 -   Async-only as of v5.0.
 -   Can return any valid JS data type (including functions).

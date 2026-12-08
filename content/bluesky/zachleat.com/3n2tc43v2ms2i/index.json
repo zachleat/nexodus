@@ -116,6 +116,32 @@
 			"date": "2026-11-23T09:31:49.254Z",
 			"content": "<p>As someone who tinkers but doesn't code for a living: static is what lets people like me run their own site at all! The real win would be making it easy for everyone, so people could own their corner of the web instead of renting it from platforms. Servers, JS and CMSes just raise the bar</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:kcv2wxrb4n2udsrtzethln64/app.bsky.feed.post/3n46cgoww4c2z",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n2tiaelrvc2i",
+			"url": "https://bsky.app/profile/ameye.dev/post/3n46cgoww4c2z",
+			"author": {
+				"name": "ameye",
+				"url": "https://bsky.app/profile/ameye.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:kcv2wxrb4n2udsrtzethln64/bafkreiabx57sw24eflgyv752dhor6rgibc7mef7z2ghnqpsfhqcbpnnoom"
+			},
+			"date": "2026-12-08T16:47:33.246Z",
+			"content": "<p>Fully switched to webc for a new project, really like it so far!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n46f2b26f22h",
+			"parentId": "at://did:plc:kcv2wxrb4n2udsrtzethln64/app.bsky.feed.post/3n46cgoww4c2z",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n46f2b26f22h",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-08T17:34:17.245Z",
+			"content": "<p>awesome! I hope you’re using the v0.12 betas!</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
