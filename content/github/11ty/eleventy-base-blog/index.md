@@ -20,7 +20,7 @@ metadata:
   uuid: 11ty/import::github::11ty/eleventy-base-blog
   type: github
   url: https://github.com/11ty/eleventy-base-blog
-  importHash: 042535baa79fbf62
+  importHash: 49dea1474b27540a
 tags:
   - blog
   - eleventy
@@ -120,6 +120,7 @@ Deploy this Eleventy site in just a few clicks on these services:
 -   Read more about [Deploying an Eleventy project](https://www.11ty.dev/docs/deployment/) to the web.
 -   [Deploy this to **Netlify**](https://app.netlify.com/start/deploy?repository=https://github.com/11ty/eleventy-base-blog)
 -   [Deploy this to **Vercel**](https://vercel.com/import/project?template=11ty%2Feleventy-base-blog)
+-   Deploy this to **Wasmer Edge**: [![Deploy to Wasmer](Deploy-to-Wasmer-171717-wUW76Nuux1tz.svg+xml;charset=utf-8)](https://wasmer.io/apps/create?github=11ty%2Feleventy-base-blog)
 -   Look in `.github/workflows/gh-pages.yml.sample` for information on [Deploying to **GitHub Pages**](https://www.11ty.dev/docs/deployment/#deploy-an-eleventy-project-to-git-hub-pages).
 -   [Try it out on **Stackblitz**](https://stackblitz.com/github/11ty/eleventy-base-blog)
 

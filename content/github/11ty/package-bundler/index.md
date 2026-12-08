@@ -11,10 +11,11 @@ date: 2025-07-02T20:11:15.000Z
 metadata:
   name: 11ty/package-bundler
   language: JavaScript
+  archived: true
   uuid: 11ty/import::github::11ty/package-bundler
   type: github
   url: https://github.com/11ty/package-bundler
-  importHash: 2e4cda529d659654
+  importHash: 32f13ae993841f42
 ---
 # @11ty/package-bundler
 

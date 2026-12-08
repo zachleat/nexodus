@@ -1,0 +1,22 @@
+{
+	"comments": [
+		{
+			"id": "117747264002343086",
+			"parentId": 0,
+			"url": "https://ruby.social/@remi/117747263970947771",
+			"author": {
+				"name": "Remi Mercier",
+				"url": "https://ruby.social/@remi",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/111/279/255/445/702/763/original/81737661612d2e0a.jpg"
+			},
+			"date": "2026-12-07T21:57:43.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> Yeah, kids will do that for you. When the ~~pager~~ fire alarm goes off because ~~devs~~ kids ran insecure ~~software~~ hot glue guns.</p>",
+			"via": "fediverse"
+		}
+	],
+	"counts": {
+		"likes": 15,
+		"comments": 1,
+		"via": "fediverse"
+	}
+}

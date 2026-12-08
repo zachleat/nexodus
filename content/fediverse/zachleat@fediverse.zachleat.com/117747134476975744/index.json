@@ -1,0 +1,81 @@
+{
+	"comments": [
+		{
+			"id": "117747149533433539",
+			"parentId": 0,
+			"url": "https://social.cthonic.app/@cthos/statuses/01M996H1Q37VXA01HV8BXGW7ZW",
+			"private": true,
+			"date": "2026-12-07T21:28:31.000Z",
+			"via": "fediverse"
+		},
+		{
+			"id": "117747165118982200",
+			"parentId": "117747149533433539",
+			"url": "https://fediverse.zachleat.com/@zachleat/117747165118982200",
+			"private": true,
+			"date": "2026-12-07T21:32:35.258Z",
+			"via": "fediverse"
+		},
+		{
+			"id": "117747168086742176",
+			"parentId": "117747165118982200",
+			"url": "https://social.cthonic.app/@cthos/statuses/01M996SV6DN3YPSGSB8EC8Q2EN",
+			"private": true,
+			"date": "2026-12-07T21:33:19.000Z",
+			"via": "fediverse"
+		},
+		{
+			"id": "117747170522716243",
+			"parentId": "117747149533433539",
+			"url": "https://hcommons.social/@adjb/117747170468015773",
+			"private": true,
+			"date": "2026-12-07T21:33:56.000Z",
+			"via": "fediverse"
+		},
+		{
+			"id": "117747201695765769",
+			"parentId": 0,
+			"url": "https://mastodon.social/@khalidabuhakmeh/117747201629155804",
+			"author": {
+				"name": "Khalid ⚡",
+				"url": "https://mastodon.social/@khalidabuhakmeh",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/296/176/354/255/607/original/7a50fef77f77d490.png"
+			},
+			"date": "2026-12-07T21:41:52.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> wat wat wat?</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117747212684743759",
+			"parentId": "117747201695765769",
+			"url": "https://fediverse.zachleat.com/@zachleat/117747212684743759",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-07T21:44:41.053Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@khalidabuhakmeh\" class=\"u-url mention\">@<span>khalidabuhakmeh</span></a></span> commonjs implies an aristocratjs</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117747225233735949",
+			"parentId": 0,
+			"url": "https://mastodon.social/@sil/117747223205882405",
+			"author": {
+				"name": "Stuart Langridge",
+				"url": "https://mastodon.social/@sil",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/302/147/382/032/479/original/ab95a50a2e58e997.png"
+			},
+			"date": "2026-12-07T21:47:21.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> service workers of the world unite; you have nothing to lose but your prototype chains</p>",
+			"via": "fediverse"
+		}
+	],
+	"counts": {
+		"likes": 11,
+		"reposts": 2,
+		"comments": 3,
+		"via": "fediverse"
+	}
+}
