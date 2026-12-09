@@ -14,7 +14,7 @@ metadata:
   uuid: 11ty/import::github::11ty/font-awesome-plugin
   type: github
   url: https://github.com/11ty/font-awesome-plugin
-  importHash: c3dc7569387305f9
+  importHash: 6c72f48c35654ecc
 ---
 # `@11ty/font-awesome`
 
@@ -81,6 +81,20 @@ svg,
 symbol {
 	overflow: visible;
 }
+```
+
+### Accessible text
+
+Icons are decorative (`aria-hidden="true"`) by default. Add text inside the element to give an icon an accessible name:
+
+```
+<i class="fa-regular fa-user">User profile</i>
+```
+
+The text is output as an SVG `<title>` and the icon gets `role="img"`:
+
+```
+<svg aria-labelledby="fa11-text-…" role="img" viewBox="0 0 448 512"><title id="fa11-text-…">User profile</title><use href="#far-fa-user" xlink:href="#far-fa-user"></use></svg>
 ```
 
 ### Utility classes
@@ -150,6 +164,12 @@ The above configuration will create a `{% icon %}` shortcode than can be used in
 
 ```
 {% icon "fab:font-awesome" %} Font Awesome
+```
+
+Pass `alt` to give the icon accessible text (see [Accessible text](#accessible-text)):
+
+```
+{% icon "far:user", { alt: "User profile" } %}
 ```
 
 You’ll still need to use `{% getBundle "fontawesome" %}` as noted above to output the spritesheet.

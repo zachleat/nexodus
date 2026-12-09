@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::11ty/api-generator
   type: github
   url: https://github.com/11ty/api-generator
-  importHash: 21bc9883162f2540
+  importHash: a02ea18b2bed63e9
 ---
 ![11ty Logo](logo-github-gW5pow8pImUR.svg)
 
@@ -70,4 +70,4 @@ let content = g.findData();
 -   zachleat.com is built with ![Eleventy](-Fa47ZBmcuPwB.png)
 -   11ty.dev is built with: ![Eleventy](-swMWS5tKi4hs.png)
 -   gatsbyjs.com is built with: ![Gatsby](-8ZHyeYkpZ7wB.png)
--   littlecaesars.com is built with: ![Gatsby](-gsv1cIfiPxZ9.png)
+-   littlecaesars.com is built with: ![Gatsby](-gsv1cIfiPxZ9.svg+xml)

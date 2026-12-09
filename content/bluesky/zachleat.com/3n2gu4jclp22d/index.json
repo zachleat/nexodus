@@ -71,7 +71,8 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3n2gyfcaj5c2v",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev"
+				"url": "https://bsky.app/profile/lavalva.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreibswyrltm3q5px76voj42krwkby4cgrz5zkxjaz47gfelc7q6bibm"
 			},
 			"date": "2026-11-16T16:51:23.343Z",
 			"content": "<p>I've thought about this a lot, I think it's the primary reason why the industry chose React/SPA. At first I blamed them, but now I think they have a point</p>\n<p>Forcing everyone to carry a swiss army knife is less scary than realizing you gave everybody a screwdriver and now they need a bottle opener</p>",
@@ -83,7 +84,8 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3n2gyfcrlzc2v",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev"
+				"url": "https://bsky.app/profile/lavalva.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreibswyrltm3q5px76voj42krwkby4cgrz5zkxjaz47gfelc7q6bibm"
 			},
 			"date": "2026-11-16T16:51:23.344Z",
 			"content": "<p>The engineering solution to this problem is to design tools that **can** scale up to future needs, but don't do so until it's needed. This is a big part of what we're trying to do with Marko</p>",
@@ -225,7 +227,8 @@
 			"url": "https://bsky.app/profile/lavalva.dev/post/3n2h35kvobc2t",
 			"author": {
 				"name": "Luca LaValva",
-				"url": "https://bsky.app/profile/lavalva.dev"
+				"url": "https://bsky.app/profile/lavalva.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreibswyrltm3q5px76voj42krwkby4cgrz5zkxjaz47gfelc7q6bibm"
 			},
 			"date": "2026-11-16T17:40:45.217Z",
 			"content": "<p>Haha yeah I'm certainly not advocating for React! I just think fear of a future migration is stronger than what I initially gave it credit for</p>",
