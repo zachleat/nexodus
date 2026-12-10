@@ -391,10 +391,10 @@
 		{
 			"id": "at://did:plc:gvymykdoxt2ipzpdjd235bbk/app.bsky.feed.post/3mzydre52vs2o",
 			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3mzya6mtgsc2c",
-			"url": "https://bsky.app/profile/bnijenhuis.nl/post/3mzydre52vs2o",
+			"url": "https://bsky.app/profile/handle.invalid/post/3mzydre52vs2o",
 			"author": {
 				"name": "Bernard Nijenhuis",
-				"url": "https://bsky.app/profile/bnijenhuis.nl",
+				"url": "https://bsky.app/profile/handle.invalid",
 				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:gvymykdoxt2ipzpdjd235bbk/bafkreihbvgk3vwallesr7ekxybhl62jvc7qiqhz2e67jdpmppcpfpeeaf4"
 			},
 			"date": "2026-11-10T21:05:03.068Z",

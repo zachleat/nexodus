@@ -51,6 +51,19 @@
 			"date": "2026-12-07T18:27:07.177Z",
 			"content": "<p>I sometimes describe this as \"riding the airplane engine rather than in the airplane\"</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:koka2zeq5dyisqzzfoneslq6/app.bsky.feed.post/3n45zue5gsk2n",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/x-tahosin.bsky.social/post/3n45zue5gsk2n",
+			"author": {
+				"name": "S M Tahosin",
+				"url": "https://bsky.app/profile/x-tahosin.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:koka2zeq5dyisqzzfoneslq6/bafkreiedrq5hljmmgd2pbghzhi4psenlmjkprgve7qn6rt5sa6gsuuxzje"
+			},
+			"date": "2026-12-08T14:14:08.011Z",
+			"content": "<p>jeff has the answer in this thread already, static html on a cheap vps. nothing to patch at 3am, pager stays quiet, still feels a little dangerous</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {

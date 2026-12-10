@@ -1,7 +1,48 @@
 {
 	"counts": {
-		"likes": 7,
+		"likes": 8,
 		"comments": 1,
 		"via": "bluesky"
-	}
+	},
+	"comments": [
+		{
+			"id": "at://did:plc:koka2zeq5dyisqzzfoneslq6/app.bsky.feed.post/3n4assunaxs2a",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/x-tahosin.bsky.social/post/3n4assunaxs2a",
+			"author": {
+				"name": "S M Tahosin",
+				"url": "https://bsky.app/profile/x-tahosin.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:koka2zeq5dyisqzzfoneslq6/bafkreiedrq5hljmmgd2pbghzhi4psenlmjkprgve7qn6rt5sa6gsuuxzje"
+			},
+			"date": "2026-12-09T16:46:01.219Z",
+			"content": "<p>mac runners are the one part of ci you cannot just swap for a cheap linux box, so the queue ends up deciding your whole release timing. is it queue time or the cost that bites first for you?</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4aufjr7ak2m",
+			"parentId": "at://did:plc:koka2zeq5dyisqzzfoneslq6/app.bsky.feed.post/3n4assunaxs2a",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4aufjr7ak2m",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-09T17:14:21.091Z",
+			"content": "<p>not a cost thing: the queue is never picked up</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:koka2zeq5dyisqzzfoneslq6/app.bsky.feed.post/3n4avrgfd3k2t",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4aufjr7ak2m",
+			"url": "https://bsky.app/profile/x-tahosin.bsky.social/post/3n4avrgfd3k2t",
+			"author": {
+				"name": "S M Tahosin",
+				"url": "https://bsky.app/profile/x-tahosin.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:koka2zeq5dyisqzzfoneslq6/bafkreiedrq5hljmmgd2pbghzhi4psenlmjkprgve7qn6rt5sa6gsuuxzje"
+			},
+			"date": "2026-12-09T17:38:53.950Z",
+			"content": "<p>a job that never gets picked up is worse than a slow queue, it blocks the release and gives you nothing to act on. thanks Zach, that makes it a lot clearer</p>",
+			"via": "bluesky"
+		}
+	]
 }

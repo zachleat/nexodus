@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::11ty/dev-server
   type: github
   url: https://github.com/11ty/dev-server
-  importHash: e7cd32763f8d1fd2
+  importHash: c46d345c4c1409c4
 ---
 ![11ty Logo](logo-github-gW5pow8pImUR.svg)
 
@@ -57,6 +57,9 @@ npx @11ty/eleventy-dev-server _site
 
 # Allow access from other devices on your network
 npx @11ty/eleventy-dev-server --host=0.0.0.0
+
+# Also watch files outside the served directory (repeatable, globs supported)
+npx @11ty/eleventy-dev-server _site --watch="src/css/**/*.css" --watch="src/js/**/*.js"
 
 # Disable the `domdiff` feature
 npx @11ty/eleventy-dev-server --no-domdiff
@@ -111,6 +114,36 @@ Dotfiles like `.htaccess` are not served, like most production servers, except u
 }
 ```
 
+## Compression
+
+Text responses (HTML, CSS, JavaScript, JSON, SVG, and others) of 1 KB or more are compressed with Brotli or gzip, so browser dev tools show realistic transfer sizes. Opt out with:
+
+```
+{
+  compress: false
+}
+```
+
+## Redirects
+
+Apply a hosting service’s redirect rules:
+
+```
+{
+  redirects: "netlify"
+}
+```
+
+-   `"netlify"`: `_redirects` in the served directory. Placeholders, splats, query parameters, forced rules (`!`), rewrites (`200`) and custom status pages (e.g. `404`) work.
+-   `"cloudflare"`: `_redirects` in the served directory.
+-   `"vercel"`: `redirects` and `rewrites` in `vercel.json` in the working directory.
+
+When a file exists at the URL, each service decides differently whether the rule or the file wins:
+
+<table><thead><tr><th>Service</th><th>Redirects (3xx)</th><th>Rewrites (200)</th></tr></thead><tbody><tr><td>Netlify</td><td>File (or rule with <code>!</code>)</td><td>File (or rule with <code>!</code>)</td></tr><tr><td>Cloudflare</td><td>Rule</td><td>Rule</td></tr><tr><td>Vercel</td><td>Rule</td><td>File</td></tr></tbody></table>
+
+Proxies to other origins and rules with conditions (e.g. Netlify `Country=`, Vercel `has`) are skipped.
+
 ## Reverse proxies
 
 Behind a reverse proxy that serves the site under a path, set `pathPrefix` to that path: the injected scripts and the live reload connection use it too. Live reload is a long-lived `text/event-stream` response, so the proxy must not buffer it, and must either keep the `Host` header or have its hostname in `allowedHosts`.
@@ -126,6 +159,23 @@ Live reload only accepts connections from pages served by the dev server, on `lo
 ```
 
 `allowedHosts: true` allows any hostname, which drops protection against DNS rebinding.
+
+## Live reload
+
+Live reload applies to every page (`liveReload: true`). Turn it off with `liveReload: false`, or limit it to some pages with URL patterns (other pages, e.g. a local editor with unsaved state, are never reloaded):
+
+```
+{
+  liveReload: {
+    // Pages that get live reload (default `["*"]`)
+    include: ["/", "/blog/*"],
+    // Pages that don’t, even if they match `include`
+    exclude: ["/blog/editor/"],
+  }
+}
+```
+
+Patterns use [`URLPattern`](https://developer.mozilla.org/en-US/docs/Web/API/URLPattern) pathname syntax and are relative to `pathPrefix`.
 
 ## Client API
 
@@ -164,6 +214,9 @@ npm run test
     -   _Breaking:_ URLs must match the case of files on disk to match strictest case-sensitive servers (opt out with `caseSensitive: false`)
     -   _Breaking:_ Dotfiles (e.g. `.htaccess`) are no longer served, except under `/.well-known/` (opt out with `dotfiles: true`)
     -   Emulated passthrough copy skips files that passthrough copy wouldn’t copy (OS junk files like `.DS_Store`, and `dot`/`junk` copy options), via `setPassthroughCopies()` (`setAliases()` is deprecated)
+    -   `liveReload` accepts `{ include, exclude }` URL patterns to limit live reload to matching pages (#53)
+    -   Compresses text responses with Brotli or gzip (opt out with `compress: false`) (#162)
+    -   Adds `redirects` option to apply Netlify, Cloudflare or Vercel redirect rules
     -   Similar to `404.html`, adds support for `500.html` in the output folder (used for server errors)
     -   `pathPrefix` now applies to injected client path and live reload connection
     -   Adds `data-buildawesome-preserve` attribute to opt out of `domDiff` for specific DOM nodes

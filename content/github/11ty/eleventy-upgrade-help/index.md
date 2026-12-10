@@ -9,13 +9,14 @@ date: 2021-07-09T13:48:49.000Z
 metadata:
   name: 11ty/eleventy-upgrade-help
   language: JavaScript
+  license: MIT
   tags:
     - eleventy
     - eleventy-plugin
   uuid: 11ty/import::github::11ty/eleventy-upgrade-help
   type: github
   url: https://github.com/11ty/eleventy-upgrade-help
-  importHash: 95f32edf8e72fd48
+  importHash: 6bb348e925d7ca41
 tags:
   - eleventy
   - eleventy-plugin

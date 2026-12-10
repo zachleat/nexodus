@@ -88,12 +88,90 @@
 			"date": "2026-12-10T00:07:24.217Z",
 			"content": "<p>You, sir, have been ratioed.</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:jlvgxjh43wtfobeui5mdzepz/app.bsky.feed.post/3n4by4xel422y",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/techniq.dev/post/3n4by4xel422y",
+			"author": {
+				"name": "Sean Lynch",
+				"url": "https://bsky.app/profile/techniq.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:jlvgxjh43wtfobeui5mdzepz/bafkreigabpnxmzmtttjky3ljnxxg67opz6c6bkxo5r5gqt5tbmocu64jeq"
+			},
+			"date": "2026-12-10T03:53:48.072Z",
+			"content": "<p><a href=\"https://www.npmchart.com/p/node-retrieve-globals\">www.npmchart.com/p/node-retri...</a> 😁</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:jlvgxjh43wtfobeui5mdzepz/app.bsky.feed.post/3n4by4xtsfs2y",
+			"parentId": "at://did:plc:jlvgxjh43wtfobeui5mdzepz/app.bsky.feed.post/3n4by4xel422y",
+			"url": "https://bsky.app/profile/techniq.dev/post/3n4by4xtsfs2y",
+			"author": {
+				"name": "Sean Lynch",
+				"url": "https://bsky.app/profile/techniq.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:jlvgxjh43wtfobeui5mdzepz/bafkreigabpnxmzmtttjky3ljnxxg67opz6c6bkxo5r5gqt5tbmocu64jeq"
+			},
+			"date": "2026-12-10T03:53:48.073Z",
+			"content": "<p>Basically all transitively from @11ty/eleventy...</p>\n<p><a href=\"https://www.npmchart.com/compare?p=node-retrieve-globals,%4011ty%2Feleventy\">www.npmchart.com/compare?p=no...</a></p>\n<p>although not exactly sure how it's lower (not a dev dependency) 🤔</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4d4ar2yjk2v",
+			"parentId": "at://did:plc:jlvgxjh43wtfobeui5mdzepz/app.bsky.feed.post/3n4by4xtsfs2y",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4d4ar2yjk2v",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-10T14:40:10.390Z",
+			"content": "<p>not all versions of @11ty/eleventy use it 🤷‍♂️</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:jlvgxjh43wtfobeui5mdzepz/app.bsky.feed.post/3n4d4d5fnks2d",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4d4ar2yjk2v",
+			"url": "https://bsky.app/profile/techniq.dev/post/3n4d4d5fnks2d",
+			"author": {
+				"name": "Sean Lynch",
+				"url": "https://bsky.app/profile/techniq.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:jlvgxjh43wtfobeui5mdzepz/bafkreigabpnxmzmtttjky3ljnxxg67opz6c6bkxo5r5gqt5tbmocu64jeq"
+			},
+			"date": "2026-12-10T14:41:30.431Z",
+			"content": "<p>awe!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:ui3df4hvgeb7p6hup65q4vfb/app.bsky.feed.post/3n4d5feonwc23",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4az5uouzk2j",
+			"url": "https://bsky.app/profile/timfish.dev/post/3n4d5feonwc23",
+			"author": {
+				"name": "Tim Fish",
+				"url": "https://bsky.app/profile/timfish.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ui3df4hvgeb7p6hup65q4vfb/bafkreicsrxam222kncybtbvaruofvad66xcrhqygxby4xqaqembjxgadom"
+			},
+			"date": "2026-12-10T15:00:38.915Z",
+			"content": "<p>This one of mine has 10m weekly downloads and zero stars!<br>\n<a href=\"https://www.npmjs.com/package/node-api-version\">www.npmjs.com/package/node...</a></p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4d5nqbml22o",
+			"parentId": "at://did:plc:ui3df4hvgeb7p6hup65q4vfb/app.bsky.feed.post/3n4d5feonwc23",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4d5nqbml22o",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-10T15:05:19.509Z",
+			"content": "<p>hah! wild!</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 27,
-		"comments": 4,
-		"quotes": 1,
+		"likes": 33,
+		"comments": 5,
+		"quotes": 2,
 		"via": "bluesky"
 	}
 }
