@@ -1,0 +1,99 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4az5uouzk2j",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4az5uouzk2j",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-09T18:39:32.821Z",
+			"content": "<p>I might ask those 12 people to unstar just for the absurdity of it</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:urfts2xvhymbnr4tbp23w7vp/app.bsky.feed.post/3n4az7ot5ds2t",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/alain.oso.social/post/3n4az7ot5ds2t",
+			"author": {
+				"name": "alain.oso.social",
+				"url": "https://bsky.app/profile/alain.oso.social"
+			},
+			"date": "2026-12-09T18:40:33.780Z",
+			"content": "<p>13 and counting...</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xius3nfxhfc3qqb65lj5sibu/app.bsky.feed.post/3n4b2cwbi6k2m",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/tristantimblin.dev/post/3n4b2cwbi6k2m",
+			"author": {
+				"name": "Tristan",
+				"url": "https://bsky.app/profile/tristantimblin.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:xius3nfxhfc3qqb65lj5sibu/bafkreibnepeozl34mjqhevsqdgef3pnch56d75i4opd556xg37vgwqnniu"
+			},
+			"date": "2026-12-09T19:00:15.994Z",
+			"content": "<p>Of the 12 I wonder how many have never used the package</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4b2jgrurs2u",
+			"parentId": "at://did:plc:urfts2xvhymbnr4tbp23w7vp/app.bsky.feed.post/3n4az7ot5ds2t",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4b2jgrurs2u",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-09T19:03:54.636Z",
+			"content": "<p>hey, you unstar that right now</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:urfts2xvhymbnr4tbp23w7vp/app.bsky.feed.post/3n4b2rapkks2t",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4b2jgrurs2u",
+			"url": "https://bsky.app/profile/alain.oso.social/post/3n4b2rapkks2t",
+			"author": {
+				"name": "alain.oso.social",
+				"url": "https://bsky.app/profile/alain.oso.social"
+			},
+			"date": "2026-12-09T19:08:16.703Z",
+			"content": "<p>sorry, too busy retrieving them globals</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4b2spc7qc2f",
+			"parentId": "at://did:plc:urfts2xvhymbnr4tbp23w7vp/app.bsky.feed.post/3n4b2rapkks2t",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4b2spc7qc2f",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-09T19:09:05.550Z",
+			"content": "<p>oh no, the streisand effect</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:r2ujh2xxqbngwq7bjqmklrra/app.bsky.feed.post/3n4bli4saok2x",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/jamessw.com/post/3n4bli4saok2x",
+			"author": {
+				"name": "James Stuckey Weber",
+				"url": "https://bsky.app/profile/jamessw.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:r2ujh2xxqbngwq7bjqmklrra/bafkreidtttq5itpkw5dc76kwijk5zdcsncodgjiu6m4xl2k3oyxxuzzthy"
+			},
+			"date": "2026-12-10T00:07:24.217Z",
+			"content": "<p>You, sir, have been ratioed.</p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 27,
+		"comments": 4,
+		"quotes": 1,
+		"via": "bluesky"
+	}
+}

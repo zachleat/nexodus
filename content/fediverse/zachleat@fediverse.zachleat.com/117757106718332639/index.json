@@ -1,0 +1,140 @@
+{
+	"comments": [
+		{
+			"id": "117757137976341705",
+			"parentId": 0,
+			"url": "https://mastodon.social/@khalidabuhakmeh/117757137750435802",
+			"author": {
+				"name": "Khalid ⚡",
+				"url": "https://mastodon.social/@khalidabuhakmeh",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/296/176/354/255/607/original/7a50fef77f77d490.png"
+			},
+			"date": "2026-12-09T15:48:45.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> haha, dude.... I have been running into the same exact issue for the last week. There's one Mac Mini under Satya Nadella's desk that the entire planet runs their macOS actions on.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117757153064894183",
+			"parentId": 0,
+			"url": "https://hachyderm.io/@sanityinc/117757153014051527",
+			"author": {
+				"name": "Steve Purcell",
+				"url": "https://hachyderm.io/@sanityinc",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/610/034/317/663/254/original/1b085cd884380afc.jpg"
+			},
+			"date": "2026-12-09T15:52:38.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> in this economy?</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117757161138033005",
+			"parentId": "117757137976341705",
+			"url": "https://fediverse.zachleat.com/@zachleat/117757161138033005",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-09T15:54:42.405Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@khalidabuhakmeh\" class=\"u-url mention\">@<span>khalidabuhakmeh</span></a></span> ugh, yes. If they didn’t mark my CI tests as failures but as indeterminate/unfinished runs it wouldn’t bother me so much (maybe a cheeky and very optional cc to <span class=\"h-card\" translate=\"no\"><a href=\"https://notacult.social/@cassidoo\" class=\"u-url mention\">@<span>cassidoo</span></a></span>)</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117757167638870439",
+			"parentId": "117757153064894183",
+			"url": "https://fediverse.zachleat.com/@zachleat/117757167638870439",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-09T15:56:21.598Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://hachyderm.io/@sanityinc\" class=\"u-url mention\">@<span>sanityinc</span></a></span> *holds up oliver-twist bowl higher*</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117757179523900432",
+			"parentId": "117757161138033005",
+			"url": "https://mastodon.social/@khalidabuhakmeh/117757179364102387",
+			"author": {
+				"name": "Khalid ⚡",
+				"url": "https://mastodon.social/@khalidabuhakmeh",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/296/176/354/255/607/original/7a50fef77f77d490.png"
+			},
+			"date": "2026-12-09T15:59:20.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://notacult.social/@cassidoo\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>cassidoo</span></a></span> I just moved my macOS actions out into a weekly run and will review failures if they happen. Life's too short.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117757187852633606",
+			"parentId": "117757179523900432",
+			"url": "https://fediverse.zachleat.com/@zachleat/117757187852633606",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-09T16:01:30.036Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@khalidabuhakmeh\" class=\"u-url mention\">@<span>khalidabuhakmeh</span></a></span> ooh, I like that.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117757204682799741",
+			"parentId": "117757187852633606",
+			"url": "https://mastodon.social/@khalidabuhakmeh/117757204597900943",
+			"author": {
+				"name": "Khalid ⚡",
+				"url": "https://mastodon.social/@khalidabuhakmeh",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/296/176/354/255/607/original/7a50fef77f77d490.png"
+			},
+			"date": "2026-12-09T16:05:45.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> You can still start the mac-os runner during each build as well, but just not have them block the main build, but also in most cases it's just being a little paranoid (imho)</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117757337691418342",
+			"parentId": "117757167638870439",
+			"url": "https://hachyderm.io/@sanityinc/117757337626616734",
+			"author": {
+				"name": "Steve Purcell",
+				"url": "https://hachyderm.io/@sanityinc",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/610/034/317/663/254/original/1b085cd884380afc.jpg"
+			},
+			"date": "2026-12-09T16:39:35.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> Dickens voice: no 'ARM shall come to him</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117757357648040016",
+			"parentId": "117757337691418342",
+			"url": "https://fediverse.zachleat.com/@zachleat/117757357648040016",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-09T16:44:40.908Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://hachyderm.io/@sanityinc\" class=\"u-url mention\">@<span>sanityinc</span></a></span> look, I want to combine Node’s test runner it.expectFailure and Great Expectations but this is a rabbit hole for another day</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117758147276796284",
+			"parentId": "117757179523900432",
+			"url": "https://indieweb.social/@jasonkarns/117758147243553513",
+			"author": {
+				"name": "jasonkarns",
+				"url": "https://indieweb.social/@jasonkarns",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/110/732/846/803/418/446/original/66056b238ea9b205.png"
+			},
+			"date": "2026-12-09T20:05:29.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@khalidabuhakmeh\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>khalidabuhakmeh</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://notacult.social/@cassidoo\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>cassidoo</span></a></span> if only GitHub didn’t have shit stupid policy on scheduled jobs.</p><p>Low-activity repos (ie ALL my oss ) get the jobs disabled if scheduled. And they don’t just disable the schedule trigger, the disable the entire workflow (like, for push out any other trigger too)</p>",
+			"via": "fediverse"
+		}
+	],
+	"counts": {
+		"likes": 5,
+		"reposts": 1,
+		"comments": 2,
+		"via": "fediverse"
+	}
+}

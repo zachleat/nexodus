@@ -148,6 +148,19 @@
 			"date": "2026-12-08T15:42:10.000Z",
 			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> and AMD will be the cherry on top 🍒</p>",
 			"via": "fediverse"
+		},
+		{
+			"id": "117757712554778439",
+			"parentId": "117747212684743759",
+			"url": "https://hachyderm.io/@FND/117757712332535661",
+			"author": {
+				"name": "FND",
+				"url": "https://hachyderm.io/@FND",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/111/694/392/218/001/503/original/c23b48f83c8d2b87.jpg"
+			},
+			"date": "2026-12-09T18:14:52.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@khalidabuhakmeh\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>khalidabuhakmeh</span></a></span> boujs.ie?</p>",
+			"via": "fediverse"
 		}
 	],
 	"counts": {
