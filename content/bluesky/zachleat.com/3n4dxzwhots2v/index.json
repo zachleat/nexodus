@@ -1,6 +1,178 @@
 {
 	"counts": {
-		"likes": 2,
+		"likes": 21,
+		"comments": 5,
 		"via": "bluesky"
-	}
+	},
+	"comments": [
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4dygx7uns2v",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4dygx7uns2v",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-10T23:04:42.940Z",
+			"content": "<p>anyway this is originally from 2022 <a href=\"https://www.zachleat.com/twitter/1539332322549538816/\">www.zachleat.com/twitter/1539...</a></p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:a64baelxsmvy6aonnbfhbirv/app.bsky.feed.post/3n4dyoiogns2u",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/tfedder.de/post/3n4dyoiogns2u",
+			"author": {
+				"name": "Tobias Fedder",
+				"url": "https://bsky.app/profile/tfedder.de",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:a64baelxsmvy6aonnbfhbirv/bafkreigcjhsxk6uz4plibvdto6t23vicadmispnvgq2hlpj23x2fyilngy"
+			},
+			"date": "2026-12-10T23:08:56.123Z",
+			"content": "<p>enough is enough<br>\nvs<br>\nmore is more</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:4q4gbz2leefj42wgosoulqmv/app.bsky.feed.post/3n4e35k6phc2r",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/evaogbe.bsky.social/post/3n4e35k6phc2r",
+			"author": {
+				"name": "Eva Ogbe",
+				"url": "https://bsky.app/profile/evaogbe.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:4q4gbz2leefj42wgosoulqmv/bafkreie24xxgjtxyuq67gsf6dpjx4k775qo4zlqqype2xv7eeswa5ajkqq"
+			},
+			"date": "2026-12-10T23:53:08.504Z",
+			"content": "<p>\"We're trying to find the fastest plane to get from New York to Tokyo\" <br>\n\"With my Toyato Corolla, I can easily get from New York to Boston in less than a third the time as your best efforts to get to Tokyo by plane\" <br>\n\"That's not fair to compare them\" <br>\n\"Why?\" <br>\n\"I want to go to Tokyo\"</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:rvfjpyltvfkaf5ggxaefylft/app.bsky.feed.post/3n4ebndm4dk2h",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/lavalva.dev/post/3n4ebndm4dk2h",
+			"author": {
+				"name": "Luca LaValva",
+				"url": "https://bsky.app/profile/lavalva.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rvfjpyltvfkaf5ggxaefylft/bafkreibswyrltm3q5px76voj42krwkby4cgrz5zkxjaz47gfelc7q6bibm"
+			},
+			"date": "2026-12-11T01:49:20.927Z",
+			"content": "<p>This is not exclusively true! You can build tools that do more *only when necessary*</p>\n<p>The problem is tools that do more before they have to</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:kfb3sec3zjyjpphnhtcmjneg/app.bsky.feed.post/3n4eoetz3dk24",
+			"parentId": "at://did:plc:rvfjpyltvfkaf5ggxaefylft/app.bsky.feed.post/3n4ebndm4dk2h",
+			"url": "https://bsky.app/profile/allandeutsch.com/post/3n4eoetz3dk24",
+			"author": {
+				"name": "Allan Deutsch",
+				"url": "https://bsky.app/profile/allandeutsch.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:kfb3sec3zjyjpphnhtcmjneg/bafkreicbkgnpixw7eyhbn2wpfb6tgjxigrvlhaolmwr46kzt67ef66t53a"
+			},
+			"date": "2026-12-11T05:37:14.780Z",
+			"content": "<p>You can also build tools that do the same thing faster! There’s a lot to learn by doing the same thing multiple times. Often a better approach only reveals itself after spending time with an earlier iteration and finding its flaws.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4finjd5ms2t",
+			"parentId": "at://did:plc:4q4gbz2leefj42wgosoulqmv/app.bsky.feed.post/3n4e35k6phc2r",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4finjd5ms2t",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-11T13:27:22.855Z",
+			"content": "<p>this analogy is so belabored that it might be entitled to paid leave</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4fk3wjbks2k",
+			"parentId": "at://did:plc:rvfjpyltvfkaf5ggxaefylft/app.bsky.feed.post/3n4ebndm4dk2h",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4fk3wjbks2k",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-11T13:53:20.192Z",
+			"content": "<p>sorry in javascript you’re contractually obligated to do more when it’s unnecessary — did you not sign the paperwork?</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4fkatjrqk2k",
+			"parentId": "at://did:plc:kfb3sec3zjyjpphnhtcmjneg/app.bsky.feed.post/3n4eoetz3dk24",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4fkatjrqk2k",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-11T13:56:04.835Z",
+			"content": "<p>this is why I build one day at a time and start my work day by deprecating everything I did yesterday</p>\n<p>gotta move fast</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:dl57keifbkjqjur5jl7xwl5r/app.bsky.feed.post/3n4flb33ef227",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/emmettnaughton.bsky.social/post/3n4flb33ef227",
+			"author": {
+				"name": "Emmett",
+				"url": "https://bsky.app/profile/emmettnaughton.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:dl57keifbkjqjur5jl7xwl5r/bafkreierm5iypg6qls7j6abyglul6hhwqikx7ndlkuenmmpoqc3atjzpja"
+			},
+			"date": "2026-12-11T14:14:06.492Z",
+			"content": "<p>BUT IS IT BLAZING FAST, ZACH!?</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4flevgkjc2y",
+			"parentId": "at://did:plc:dl57keifbkjqjur5jl7xwl5r/app.bsky.feed.post/3n4flb33ef227",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4flevgkjc2y",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-11T14:16:14.786Z",
+			"content": "<p>all of the things that said blazing fast are dead now 😅</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:dl57keifbkjqjur5jl7xwl5r/app.bsky.feed.post/3n4flfrgzzc27",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4flevgkjc2y",
+			"url": "https://bsky.app/profile/emmettnaughton.bsky.social/post/3n4flfrgzzc27",
+			"author": {
+				"name": "Emmett",
+				"url": "https://bsky.app/profile/emmettnaughton.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:dl57keifbkjqjur5jl7xwl5r/bafkreierm5iypg6qls7j6abyglul6hhwqikx7ndlkuenmmpoqc3atjzpja"
+			},
+			"date": "2026-12-11T14:16:44.162Z",
+			"content": "<p>Flew to close to the sun!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4flnzfcc22l",
+			"parentId": "at://did:plc:dl57keifbkjqjur5jl7xwl5r/app.bsky.feed.post/3n4flfrgzzc27",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4flnzfcc22l",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-11T14:21:20.929Z",
+			"content": "<p>they are all being rewritten in icarust right now</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:dl57keifbkjqjur5jl7xwl5r/app.bsky.feed.post/3n4flsqpz3k27",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4flnzfcc22l",
+			"url": "https://bsky.app/profile/emmettnaughton.bsky.social/post/3n4flsqpz3k27",
+			"author": {
+				"name": "Emmett",
+				"url": "https://bsky.app/profile/emmettnaughton.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:dl57keifbkjqjur5jl7xwl5r/bafkreierm5iypg6qls7j6abyglul6hhwqikx7ndlkuenmmpoqc3atjzpja"
+			},
+			"date": "2026-12-11T14:23:59.614Z",
+			"content": "<p>I should start icaramba language.</p>",
+			"via": "bluesky"
+		}
+	]
 }
