@@ -1,7 +1,8 @@
 {
 	"counts": {
-		"likes": 21,
-		"comments": 5,
+		"likes": 35,
+		"reposts": 4,
+		"comments": 7,
 		"via": "bluesky"
 	},
 	"comments": [
@@ -172,6 +173,227 @@
 			},
 			"date": "2026-12-11T14:23:59.614Z",
 			"content": "<p>I should start icaramba language.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:ln6p42mckoylrkcd3ds6b7vv/app.bsky.feed.post/3n4fvyuujic2z",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4flnzfcc22l",
+			"url": "https://bsky.app/profile/jim-nielsen.com/post/3n4fvyuujic2z",
+			"author": {
+				"name": "Jim Nielsen",
+				"url": "https://bsky.app/profile/jim-nielsen.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ln6p42mckoylrkcd3ds6b7vv/bafkreib6r6i4pyodvm7i4t6e55efj23vbtwrmp5iljqrmoev5jovtqrkue"
+			},
+			"date": "2026-12-11T17:26:22.702Z",
+			"content": "<p>this is world-class branding. how come this doesn't exist yet? going to start referring to every new \"migrate to rust\" project as an \"icarust\" project</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4fwijla2c26",
+			"parentId": "at://did:plc:ln6p42mckoylrkcd3ds6b7vv/app.bsky.feed.post/3n4fvyuujic2z",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4fwijla2c26",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-11T17:35:07.733Z",
+			"content": "<p>maybe redbull really does give you wiiiiings</p>\n<p>*flies away screaming*</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:dl57keifbkjqjur5jl7xwl5r/app.bsky.feed.post/3n4fwzbj2xs2l",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4fwijla2c26",
+			"url": "https://bsky.app/profile/emmettnaughton.bsky.social/post/3n4fwzbj2xs2l",
+			"author": {
+				"name": "Emmett",
+				"url": "https://bsky.app/profile/emmettnaughton.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:dl57keifbkjqjur5jl7xwl5r/bafkreierm5iypg6qls7j6abyglul6hhwqikx7ndlkuenmmpoqc3atjzpja"
+			},
+			"date": "2026-12-11T17:44:29.698Z",
+			"content": "<p>Turns out Bare metal is BLAZING HOT!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:nr74tivesbn6kylhz5ekixiw/app.bsky.feed.post/3n4g7rrv3ks2e",
+			"parentId": "at://did:plc:dl57keifbkjqjur5jl7xwl5r/app.bsky.feed.post/3n4fwzbj2xs2l",
+			"url": "https://bsky.app/profile/karlm.dev/post/3n4g7rrv3ks2e",
+			"author": {
+				"name": "Karl M.",
+				"url": "https://bsky.app/profile/karlm.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:nr74tivesbn6kylhz5ekixiw/bafkreifc3zc4pccwo26v32jdco676ldfivdvqebbe2opmgwhuvrhmjfc5y"
+			},
+			"date": "2026-12-11T20:21:22.111Z",
+			"content": "<p>I think we found out what the melting point of wax.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gbjhyhk22l",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/konnorrogers.com/post/3n4gbjhyhk22l",
+			"author": {
+				"name": "Konnor Rogers",
+				"url": "https://bsky.app/profile/konnorrogers.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:wlv2lek2tmwsfpob3r4mix7y/bafkreihcn5u3o5m6hmxjcmhzv2v3s6rltvslkcmxs2zlxi4rp6s77kybtm"
+			},
+			"date": "2026-12-11T20:52:30.782Z",
+			"content": "<p>\"What if we just....didn't?\"</p>\n<p>Where is your hydration, PPR, ISR, your component model? You can't be a true framework without those!!!</p>\n<p>😡 😡 😡</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4gcgcla2k2m",
+			"parentId": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gbjhyhk22l",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4gcgcla2k2m",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-11T21:08:38.187Z",
+			"content": "<p>you can’t just not because then you wouldn’t and as we all now know, we have to</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:sttgf52vkk46f6yuknvqxvgh/app.bsky.feed.post/3n4gcqqurdsx5",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/coryd.dev/post/3n4gcqqurdsx5",
+			"author": {
+				"name": "Cory Dransfeldt",
+				"url": "https://bsky.app/profile/coryd.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:sttgf52vkk46f6yuknvqxvgh/bafkreibcmy5qz6bq64oq2awoi66f6u5qcshdq7jqlxonyjlb3ilc6udaee"
+			},
+			"date": "2026-12-11T21:14:51.000Z",
+			"content": "<p>Here I am server rendering Preact behind a CDN so I can use the same components everywhere.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:mvy6jvolas42qzt6yezkyzou/app.bsky.feed.post/3n4gcsysbrs2u",
+			"parentId": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gbjhyhk22l",
+			"url": "https://bsky.app/profile/eatyourgreens.org.uk/post/3n4gcsysbrs2u",
+			"author": {
+				"name": "Evil Jim O’Donnell",
+				"url": "https://bsky.app/profile/eatyourgreens.org.uk",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:mvy6jvolas42qzt6yezkyzou/bafkreihrtr3s3bwdrhsmqfbdxhki3ycpmvpyq74rx6o7sc26khjxjrt5qu"
+			},
+			"date": "2026-12-11T21:15:44.140Z",
+			"content": "<p>Didn’t you know? Downloading and executing 5MB of JS is the only way to read 30kB of static HTML text in a modern browser environment.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gczecxzs23",
+			"parentId": "at://did:plc:mvy6jvolas42qzt6yezkyzou/app.bsky.feed.post/3n4gcsysbrs2u",
+			"url": "https://bsky.app/profile/konnorrogers.com/post/3n4gczecxzs23",
+			"author": {
+				"name": "Konnor Rogers",
+				"url": "https://bsky.app/profile/konnorrogers.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:wlv2lek2tmwsfpob3r4mix7y/bafkreihcn5u3o5m6hmxjcmhzv2v3s6rltvslkcmxs2zlxi4rp6s77kybtm"
+			},
+			"date": "2026-12-11T21:19:17.548Z",
+			"content": "<p>Caching HTML?! You can't do that. That is cheating.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4gddyfn5k2d",
+			"parentId": "at://did:plc:sttgf52vkk46f6yuknvqxvgh/app.bsky.feed.post/3n4gcqqurdsx5",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4gddyfn5k2d",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-11T21:25:14.150Z",
+			"content": "<p>I like your style</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:sttgf52vkk46f6yuknvqxvgh/app.bsky.feed.post/3n4ger2syckf3",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4gddyfn5k2d",
+			"url": "https://bsky.app/profile/coryd.dev/post/3n4ger2syckf3",
+			"author": {
+				"name": "Cory Dransfeldt",
+				"url": "https://bsky.app/profile/coryd.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:sttgf52vkk46f6yuknvqxvgh/bafkreibcmy5qz6bq64oq2awoi66f6u5qcshdq7jqlxonyjlb3ilc6udaee"
+			},
+			"date": "2026-12-11T21:50:34.000Z",
+			"content": "<p>If I can't over do it it's not worth doing</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:e7a22esv2knusm7myyeyjdhf/app.bsky.feed.post/3n4geyowg4s2u",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4fk3wjbks2k",
+			"url": "https://bsky.app/profile/jaredwhite.com/post/3n4geyowg4s2u",
+			"author": {
+				"name": "Jared White",
+				"url": "https://bsky.app/profile/jaredwhite.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:e7a22esv2knusm7myyeyjdhf/bafkreidzkehpcb5rba55v26p63jovadqhixksbjzeo6s4uirkzjczvx2wy"
+			},
+			"date": "2026-12-11T21:54:42.596Z",
+			"content": "<img src=\"https://static.klipy.com/ii/e293a233a303a98e471f78d04e13a1b0/24/51/7qexrjXL.gif?hh=498&amp;ww=498&amp;mp4=ayPewJz3ek0tf7R8JX7v&amp;webm=2umv2VrY66GeWi\" alt=\"Seth Meyers Says No!\">",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:mvy6jvolas42qzt6yezkyzou/app.bsky.feed.post/3n4gglsqyx22u",
+			"parentId": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gczecxzs23",
+			"url": "https://bsky.app/profile/eatyourgreens.org.uk/post/3n4gglsqyx22u",
+			"author": {
+				"name": "Evil Jim O’Donnell",
+				"url": "https://bsky.app/profile/eatyourgreens.org.uk",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:mvy6jvolas42qzt6yezkyzou/bafkreihrtr3s3bwdrhsmqfbdxhki3ycpmvpyq74rx6o7sc26khjxjrt5qu"
+			},
+			"date": "2026-12-11T22:23:17.892Z",
+			"content": "<p>Build everything from the database for every request. It’s the only way to keep content fresh.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:uthwv2jcpcccf4ec2bzsavg7/app.bsky.feed.post/3n4ghy4dcp22c",
+			"parentId": "at://did:plc:mvy6jvolas42qzt6yezkyzou/app.bsky.feed.post/3n4gglsqyx22u",
+			"url": "https://bsky.app/profile/lukewarlow.dev/post/3n4ghy4dcp22c",
+			"author": {
+				"name": "Luke",
+				"url": "https://bsky.app/profile/lukewarlow.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:uthwv2jcpcccf4ec2bzsavg7/bafkreia3pmnk72btquz6ufuupstzrg7tb23smpinwmfntnk7lfl2gj7xae"
+			},
+			"date": "2026-12-11T22:48:04.318Z",
+			"content": "<p>Would still be faster than some of these JS sites...</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:mvy6jvolas42qzt6yezkyzou/app.bsky.feed.post/3n4gidtxcds2l",
+			"parentId": "at://did:plc:uthwv2jcpcccf4ec2bzsavg7/app.bsky.feed.post/3n4ghy4dcp22c",
+			"url": "https://bsky.app/profile/eatyourgreens.org.uk/post/3n4gidtxcds2l",
+			"author": {
+				"name": "Evil Jim O’Donnell",
+				"url": "https://bsky.app/profile/eatyourgreens.org.uk",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:mvy6jvolas42qzt6yezkyzou/bafkreihrtr3s3bwdrhsmqfbdxhki3ycpmvpyq74rx6o7sc26khjxjrt5qu"
+			},
+			"date": "2026-12-11T22:54:38.190Z",
+			"content": "<p>It was a big problem back when part of my job was maintaining a very slow &amp; clunky Next.js app. 😕</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gptrwzzc2l",
+			"parentId": "at://did:plc:mvy6jvolas42qzt6yezkyzou/app.bsky.feed.post/3n4gidtxcds2l",
+			"url": "https://bsky.app/profile/konnorrogers.com/post/3n4gptrwzzc2l",
+			"author": {
+				"name": "Konnor Rogers",
+				"url": "https://bsky.app/profile/konnorrogers.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:wlv2lek2tmwsfpob3r4mix7y/bafkreihcn5u3o5m6hmxjcmhzv2v3s6rltvslkcmxs2zlxi4rp6s77kybtm"
+			},
+			"date": "2026-12-12T01:08:49.154Z",
+			"content": "<p>I do miss my 12mb of JS Create React App...</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:rbzx7kpkmeovgwk5ul3mdzzg/app.bsky.feed.post/3n4grmqxwc223",
+			"parentId": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gptrwzzc2l",
+			"url": "https://bsky.app/profile/continuumdesign.net/post/3n4grmqxwc223",
+			"author": {
+				"name": "Trevor Pierce",
+				"url": "https://bsky.app/profile/continuumdesign.net",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rbzx7kpkmeovgwk5ul3mdzzg/bafkreibbcypvzfesep3uz72dtupq3bzlvad6atb55zjcg5kaiuptpzfig4"
+			},
+			"date": "2026-12-12T01:40:40.737Z",
+			"content": "<p>Next would like a word. Saw more than one “gov” site sending 10+MB on first visit. Weren’t much to look at, either.</p>",
 			"via": "bluesky"
 		}
 	]
