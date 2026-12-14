@@ -2,7 +2,8 @@
 	"counts": {
 		"stars": 4,
 		"issues": 1,
-		"pullRequests": 3,
+		"pullRequests": 4,
+		"openPullRequests": 1,
 		"via": "github"
 	}
 }
