@@ -1,6 +1,7 @@
 <script>
 	import { getContext } from "svelte";
 	import { getComments, getCounts } from "./replies.js";
+	import { formatNumber, mediumDate } from "./format.js";
 
 	let { post, group, indexBody = false, postContent } = $props();
 	const { collections } = getContext("data");
@@ -40,7 +41,7 @@
 	let openGraphImage = $derived(post.data.metadata.type === "blog" ? `https://v1.opengraph.11ty.dev/${encodeURIComponent(post.data.metadata.url)}/medium/` : undefined);
 
 	function plural(count, singular, pluralForm = `${singular}s`) {
-		return `${count.toLocaleString("en-US")} ${count === 1 ? singular : pluralForm}`;
+		return `${formatNumber(count)} ${count === 1 ? singular : pluralForm}`;
 	}
 </script>
 <article class={["post", `post--${post.data.metadata.type}`, { "post--crosspost": crosspostType }]} data-npm-package={post.data.metadata.type === "npm" ? post.data.metadata.name : null} data-npm-version={post.data.metadata.type === "npm" ? post.data.metadata.version : null} style:--crosspost-accent={crosspostType ? `var(--${crosspostType})` : null}>
@@ -52,12 +53,12 @@
 		<span class="post-author">
 			{#if avatarUrl}<img src={avatarUrl} class="post-avatar" width="24" height="24" alt="" loading="lazy" decoding="async">{/if}
 			<span>{@html renderAuthors(post.data.authors)}</span>
-			<a href={post.url} class="post-date"><time datetime={post.date.toISOString()} title={readableDate(post.date)}>{post.date.toLocaleString("en-US", { dateStyle: "medium", timeZone: "UTC" })}</time></a>
+			<a href={post.url} class="post-date"><time datetime={post.date.toISOString()} title={readableDate(post.date)}>{mediumDate(post.date)}</time></a>
 		</span>
 		<span class="post-links">
 			<span class="post-counts">
 				{#if replyCount}<a href="{post.url}#replies-title" title={plural(replyCount, "reply", "replies")}><i class="fa-regular fa-comment"></i><span aria-hidden="true">{replyCount}</span><span class="visually-hidden">{plural(replyCount, "reply", "replies")}</span></a>{/if}
-				{#each countLabels as { key, label, icon }}{@const countIcon = key === "likes" && post.data.metadata.type === "youtube" ? "fa-regular fa-thumbs-up" : icon}{#if counts[key] && !(key === "comments" && replyCount)}<span title={plural(counts[key], label)}><i class={countIcon}></i><span aria-hidden="true">{counts[key].toLocaleString("en-US")}</span><span class="visually-hidden">{plural(counts[key], label)}</span></span>{/if}{/each}
+				{#each countLabels as { key, label, icon }}{@const countIcon = key === "likes" && post.data.metadata.type === "youtube" ? "fa-regular fa-thumbs-up" : icon}{#if counts[key] && !(key === "comments" && replyCount)}<span title={plural(counts[key], label)}><i class={countIcon}></i><span aria-hidden="true">{formatNumber(counts[key])}</span><span class="visually-hidden">{plural(counts[key], label)}</span></span>{/if}{/each}
 			</span>
 			{#each group.posts as p}<a href={p.data.metadata.url} class="post-original" style:--accent="var(--{p.data.metadata.type})" title="View on {p.data.sectionTitle}"><i class={sourceIcons[p.data.metadata.type]}></i><span class="visually-hidden">Original on {p.data.sectionTitle}</span></a>{/each}
 		</span>

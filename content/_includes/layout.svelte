@@ -3,6 +3,7 @@
 	import Activity from "./Activity.svelte";
 	import SiteStats from "./SiteStats.svelte";
 	import { statSources } from "./sources.js";
+	import { formatNumber } from "./format.js";
 
 	let { title, sourcePage, page, collections, content, buildTime } = $props();
 	const { getBundle, getSiteStats, htmlBaseUrl, readableDate } = getContext("functions");
@@ -181,8 +182,8 @@ more.addEventListener("click", showMore);`;
 						<p class="site-tagline">A versioned archive of posts from Bluesky, Mastodon, GitHub, npm, YouTube, Letterboxd, Hacker News, and blogs. Browse the <a href="/popular/" aria-current={page.url === "/popular/" ? "page" : null}>most popular posts</a>.</p>
 						<p class="site-built">Last built <time class="build-time" datetime={buildTime.toISOString()}>{readableDate(buildTime)}</time><span class="build-time-ago"></span>.</p>
 						<nav class="source-links" aria-label="Sources">
-							<a href="/" class="source-link source-link--all" aria-current={page.url === "/" ? "page" : null}><i class="fa-solid fa-layer-group"></i>All <span class="source-link-count">{siteStats.total.posts.toLocaleString("en-US")}</span></a>
-							{#each postSources as { key, label, icon }}<a href="/{key}/" class={["source-link", `source-link--${key}`]} aria-current={sourcePage?.type === key ? "page" : null}><i class={icon}></i>{label} <span class="source-link-count">{siteStats[key].posts.toLocaleString("en-US")}</span></a>{/each}
+							<a href="/" class="source-link source-link--all" aria-current={page.url === "/" ? "page" : null}><i class="fa-solid fa-layer-group"></i>All <span class="source-link-count">{formatNumber(siteStats.total.posts)}</span></a>
+							{#each postSources as { key, label, icon }}<a href="/{key}/" class={["source-link", `source-link--${key}`]} aria-current={sourcePage?.type === key ? "page" : null}><i class={icon}></i>{label} <span class="source-link-count">{formatNumber(siteStats[key].posts)}</span></a>{/each}
 						</nav>
 						<form id="search" class="search" role="search" action="javascript:void(0)">
 							<input type="search" class="search-input" placeholder="Search" aria-label="Search" autocomplete="off">

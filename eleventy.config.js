@@ -6,6 +6,7 @@ import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import eleventySvelte from "@11ty/eleventy-plugin-svelte";
 import fontAwesomePlugin from "@11ty/font-awesome";
 import { getComments, getCounts, resolveAssetUrl } from "./content/_includes/replies.js";
+import { readableDate, shortDate, friendlyDate } from "./content/_includes/format.js";
 
 function cleanCustomEmoji(str) {
 	return str.replaceAll(/\:[^:]*\:/g, "").trim();
@@ -223,20 +224,9 @@ export default function(eleventyConfig) {
 	eleventyConfig.setServerOptions({ port: 8347 });
 	eleventyConfig.addGlobalData("buildTime", () => new Date());
 	eleventyConfig.addFilter("renderAuthors", renderAuthors);
-	eleventyConfig.addFilter("readableDate", date => date.toLocaleString("en-US", {
-		dateStyle: "medium",
-		timeStyle: "short",
-		timeZone: "UTC",
-	}) + " UTC");
-	eleventyConfig.addFilter("shortDate", date => date.toLocaleString("en-US", {
-		month: "short",
-		year: "numeric",
-		timeZone: "UTC",
-	}));
-	eleventyConfig.addFilter("friendlyDate", date => date.toLocaleString("en-US", {
-		dateStyle: "long",
-		timeZone: "UTC",
-	}));
+	eleventyConfig.addFilter("readableDate", readableDate);
+	eleventyConfig.addFilter("shortDate", shortDate);
+	eleventyConfig.addFilter("friendlyDate", friendlyDate);
 	// Reply time relative to the post, e.g. “5 min later”
 	eleventyConfig.addFilter("timeAfter", (date, start) => {
 		let minutes = Math.floor((date - start) / 60000);
@@ -254,7 +244,7 @@ export default function(eleventyConfig) {
 		if(days < 30) {
 			return `${days} ${days === 1 ? "day" : "days"} later`;
 		}
-		return date.toLocaleString("en-US", { dateStyle: "long", timeZone: "UTC" });
+		return friendlyDate(date);
 	});
 
 	eleventyConfig.on("eleventy.after", async ({ directories }) => {

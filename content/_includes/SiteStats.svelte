@@ -1,6 +1,7 @@
 <script>
 	import { getContext } from "svelte";
 	import { statSources } from "./sources.js";
+	import { formatNumber } from "./format.js";
 
 	const { collections } = getContext("data");
 	const { getSiteStats, shortDate } = getContext("functions");
@@ -50,7 +51,7 @@
 	<tr class="site-stats--{key}">
 		{#if icon}<th scope="row" title={label}><a href="/{key}/"><i class={icon}></i><span class="visually-hidden">{label}</span></a></th>{:else}<th scope="row">{label}</th>{/if}
 		<td><time datetime={siteStats[key].oldest.toISOString()}>{shortDate(siteStats[key].oldest)}</time></td>
-		{#each statLabels as stat}<td class="site-stats-col--{stat.key}">{#each getStatCell(key, stat.key) as { icon, title, value }, index}{#if index}<br>{/if}<span class="site-stats-value">{#if icon}<i class={icon} {title}></i> {/if}{value.toLocaleString("en-US")}</span>{/each}</td>{/each}
+		{#each statLabels as stat}<td class="site-stats-col--{stat.key}">{#each getStatCell(key, stat.key) as { icon, title, value }, index}{#if index}<br>{/if}<span class="site-stats-value">{#if icon}<i class={icon} {title}></i> {/if}{formatNumber(value)}</span>{/each}</td>{/each}
 	</tr>
 {/snippet}
 {#if siteStats}
