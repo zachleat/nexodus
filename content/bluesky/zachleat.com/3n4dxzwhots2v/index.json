@@ -2,7 +2,7 @@
 	"counts": {
 		"likes": 37,
 		"reposts": 4,
-		"comments": 7,
+		"comments": 8,
 		"via": "bluesky"
 	},
 	"comments": [
@@ -394,6 +394,19 @@
 			},
 			"date": "2026-12-12T01:40:40.737Z",
 			"content": "<p>Next would like a word. Saw more than one “gov” site sending 10+MB on first visit. Weren’t much to look at, either.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:sqtuomocv5hc3jahcenget2h/app.bsky.feed.post/3n4pgdkx3222d",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/gorkemkaranet.bsky.social/post/3n4pgdkx3222d",
+			"author": {
+				"name": "Gorkem Kara",
+				"url": "https://bsky.app/profile/gorkemkaranet.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:sqtuomocv5hc3jahcenget2h/bafkreihpnkhvuntxxuohokzczqxw6weabj7tgqd4sph4uwm57dxca4jbha"
+			},
+			"date": "2026-12-15T12:12:38.913Z",
+			"content": "<p>missing the last line: \"ok but can we just lazy load mine and call it even\"</p>",
 			"via": "bluesky"
 		}
 	]
