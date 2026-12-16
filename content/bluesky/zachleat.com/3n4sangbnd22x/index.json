@@ -1,0 +1,35 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4sbjso2rk2e",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4sbjso2rk2e",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-16T15:24:38.839Z",
+			"content": "<p>Looks like it’s exclusive to the arm64 macos runners, swapping from `macos-latest` to `macos-26-intel` seems like a viable workaround for now.</p>\n<p>(no one else do this, I want the entire pool to myself)</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:brimpw7k46xczmr4pqst45df/app.bsky.feed.post/3n4sbzlrahc2h",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/schalkneethling.com/post/3n4sbzlrahc2h",
+			"author": {
+				"name": "Schalk Neethling",
+				"url": "https://bsky.app/profile/schalkneethling.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:brimpw7k46xczmr4pqst45df/bafkreiedld3pbxvbn5xsgifwpbzqkvsf6axc4og5zllsna25etub4r53qa"
+			},
+			"date": "2026-12-16T15:33:28.473Z",
+			"content": "<p>My VoiceOver tests can also do with some of that.</p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 4,
+		"comments": 2,
+		"via": "bluesky"
+	}
+}

@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::zachleat/is-this-still-being-maintained
   type: github
   url: https://github.com/zachleat/is-this-still-being-maintained
-  importHash: d382a1c0d2564aeb
+  importHash: 047300215466c0f9
 ---
 # is-this-still-being-maintained
 
@@ -198,6 +198,8 @@ Each project's **`description`** comes from the published `latest` version's npm
 Each project carries **`isPinned`** — `true` when the repo is pinned to any of the configured profiles (`githubUsers` / `githubOrgs`). Pins can cross owners (a user can pin an org's repo), so pins from every configured login are pooled into one set; workspace members inherit their parent repo's value. Reported only — it doesn't affect scoring or filtering.
 
 Each published package carries **`npmDeprecated`** — `true` when its `latest` version is marked deprecated on npm (`null` for anything not published). This is **reported only**: it does not feed the score, filtering, or any other logic.
+
+Each published package carries **`stableProvenance`** and **`prereleaseProvenance`** — `true` when `lastStablePublishVersion` / `prereleaseVersion` was published to npm with [provenance](https://docs.npmjs.com/generating-provenance-statements), `null` when there is no such version. Reported only.
 
 Each published package carries **`releaseUrl`** — the GitHub release matching `lastPublishVersion`, trying tags `v{version}`, `{version}`, `{name}@{version}`, `{name}@v{version}`, then for workspace packages `{folder}@{version}` and `{folder}@v{version}` (the workspace folder's basename) in order (drafts skipped). `null` when unpublished or no release matches.
 
