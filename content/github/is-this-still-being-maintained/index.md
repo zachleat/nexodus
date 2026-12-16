@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::zachleat/is-this-still-being-maintained
   type: github
   url: https://github.com/zachleat/is-this-still-being-maintained
-  importHash: 78ef6f77e5d7923f
+  importHash: d382a1c0d2564aeb
 ---
 # is-this-still-being-maintained
 
@@ -91,7 +91,7 @@ This gets exactly the same bypass as an `alwaysInclude` entry — the archived, 
 
 **Template copies are de-duplicated.** Many repos are generated from a starter (e.g. `eleventy-base-blog`) and keep the template's `package.json` name, so several repos claim the same npm package. Each published package is attributed only to the repo npm names in its `repository` field; repos that merely inherited the name are marked `not-source` and dropped, so the same package never appears more than once. If npm has no `repository` field, the package is kept as-is (it can't be disproven). With `publishedOnly` (the default), repos that have a `package.json` but were never published to npm — demos, starters, one-offs — are also left out of the report; the run summary still tells you how many were excluded. Set `publishedOnly: false` to include them.
 
-**npm workspaces are expanded.** If a repo's root `package.json` declares `workspaces`, each published workspace member becomes its own project (matched paths: exact dirs and a single trailing `/*`). A member carries its own npm metrics (downloads, publish dates, maintainers) but **inherits the parent repo's GitHub metrics** — stars, issues, and PRs are repo-level and can't be split per package, so sibling packages in one monorepo share those signals. The workspace root itself (usually `private: true` with no name) is filtered as normal, and each member records its `workspacePath` in the JSON. This is what surfaces packages like `@11ty/eleventy-utils` that live only inside a monorepo.
+**npm workspaces are expanded.** If a repo's root `package.json` declares `workspaces`, each published workspace member becomes its own project (matched paths: exact dirs and a single trailing `/*`). A member carries its own npm metrics (downloads, publish dates, maintainers) but **inherits the parent repo's GitHub metrics** — stars, issues, and PRs are repo-level and can't be split per package, so sibling packages in one monorepo share those signals. When the repo also has a reported, non-deprecated root package (e.g. `@11ty/eleventy`), the root gets all issue and PR counts and the members report 0. The workspace root itself (usually `private: true` with no name) is filtered as normal, and each member records its `workspacePath` in the JSON. This is what surfaces packages like `@11ty/eleventy-utils` that live only inside a monorepo.
 
 **GitHub template repositories are kept even without npm.** A repo flagged as a template (`isTemplate`) is worth tracking as a maintained project even if it has no `package.json` or was never published, so it's included and scored on its GitHub activity alone. If its name happens to collide with someone else's npm package, that foreign npm data is _not_ attached — the template shows no downloads/publish dates and scores purely on repo signals. A template repo is kept even when its root `package.json` is `"private": true` — declaring `workspaces` conventionally makes the root private, and that shouldn't erase the template itself. Only the repo **root** gets that exemption: workspace members inherit `isTemplate` from the parent, so private members are still filtered. (Templates still respect the fork/disabled filters.)
 
@@ -128,7 +128,7 @@ attention = max(neglect, security)
 neglect   = staleness × demand
 ```
 
--   **staleness** (0–1): days since the most recent git push _or_ npm publish, ramping to 1.0 at `fullyStaleDays` (default 730 = 2 years).
+-   **staleness** (0–1): days since the last stable npm publish, prerelease publish, and git push, blended by `stalenessWeights` (default 0.7 / 0.2 / 0.1), each ramping to 1.0 at `fullyStaleDays` (default 730 = 2 years).
 -   **demand** (`backlogFloor`–1): how much open work is piling up — see below.
 -   **security** (0–`securityWeight`): open runtime vulnerabilities, a separate term that ignores staleness — see [Security](#security-a-separate-staleness-independent-term).
 -   **archived repos always score 0**: `attention` is forced to 0, because archiving is an explicit "no longer maintained" declaration — nothing is being asked of the project, however big its backlog. The `neglect` and `security` sub-scores are still reported in `breakdown` so you can see what it would otherwise have scored, and its download/publish stats still count.
@@ -145,6 +145,7 @@ Raw counts are deceptive: a busy flagship accrues issues _because_ it's popular.
 
 -   **Log-scaled** counts (`issuesSaturation` 300, `prsSaturation` 60), so a couple of items move the needle but a huge pile doesn't just peg the ceiling.
 -   **PR-weighted** (`backlogWeights`, default issues 0.3 / PRs 0.7): an ignored PR is a stronger "not maintained" signal than an open issue.
+-   **Split across monorepos**: counts go to the root package when there is one, otherwise they are divided by the repo's published packages (`repoPackageCount`).
 
 (Security vulnerabilities are handled by a separate term — see below — because they should surface even on an actively-maintained repo.)
 
@@ -154,7 +155,7 @@ Tune any of these in `config.json` under `"scoring"`. Every sub-score is written
 
 ### Security (a separate, staleness-independent term)
 
-`score = 100 × attention × importance`, where `attention = max(neglect, security)`. So security is its **own** term, not part of `demand` — it **bypasses the staleness gate**, because an unpatched vulnerability is urgent even on an actively-pushed repo. `security = securitySub × securityWeight` (default `securityWeight` 0.5), where `securitySub` is the log-scaled runtime alert count (`vulnerabilitiesSaturation` 10). A vulnerable-but-active package now surfaces on its `security` term even when `neglect` is ~0.
+`score = 100 × attention × importance`, where `attention = max(neglect, security)`. So security is its **own** term, not part of `demand` — it **bypasses the staleness gate**, because an unpatched vulnerability is urgent even on an actively-pushed repo. `security = securitySub × securityWeight` (default `securityWeight` 1), where `securitySub` is the log-scaled runtime alert count (`vulnerabilitiesSaturation` 10). A vulnerable-but-active package now surfaces on its `security` term even when `neglect` is ~0.
 
 `openVulnerabilities` counts known-vulnerable dependencies in the package's **published** dependency tree — an `npm audit` equivalent assembled from two free, unauthenticated APIs:
 
@@ -176,7 +177,7 @@ Dependency versions are deduped across every package, so OSV is queried once for
 
 ### A note on "staleness"
 
-Staleness uses the **most recent** of a git push or a **stable** npm publish (the `latest` dist-tag). Prerelease publishes (alphas/betas) are deliberately ignored in the score — a package that only ships prereleases isn't counted as "released" — but frequent prerelease work still keeps a repo fresh via its git `pushedAt`. The report still records the prerelease dates (`lastPublish` / `lastPublishVersion`); they're just not fed into staleness. To use them anyway, point `activityDays` in `lib/score.js` back at `project.lastPublish`.
+For npm packages, the last **stable** publish (the `latest` dist-tag) dominates, so prereleases and unreleased commits only partly offset an old release. Set a weight to `0` in `stalenessWeights` to ignore that signal. Unpublished repos use the last git push alone.
 
 ## Caching
 
@@ -185,15 +186,10 @@ All GitHub and npm responses are cached to `.cache/` for `cacheDuration` (defaul
 ## Output
 
 -   **stdout**: a cumulative **Health Rating** headline, then a table sorted worst-first by score, colored (red ≥60, yellow ≥30).
-    
--   **Health Rating** (`healthRating`, also a top-level field in `report.json`): a single 0–100 measure of how maintained _all_ your packages are — the plain mean of per-package health (`100 − score`), counting every package equally. Higher is better.
-    
-    It is deliberately **not** download-weighted. npm downloads are power-law distributed, so weighting by them lets a handful of mega-packages own the score and a long tail of abandoned packages barely register (for the `react` org that was the difference between 96.9 and 86.7, with the top 5 packages holding 60% of the weight). Popularity is still represented, because each package's own `score` is already scaled by importance.
-    
+-   **Health Rating** (`healthRating`, also a top-level field in `report.json`): the percentage of packages in non-archived repos that score below 10. Higher is better.
 -   **`docs/report.json`** (directory set by `outputDir`, created if missing; override the full path with `--json`): `{ config, count, projects[] }`, each project carrying raw metrics + `score` + `breakdown`. Projects are sorted **alphabetically by package name** (not by score) so the file is stable to commit to source control — each package keeps its line across runs and diffs show real metric changes instead of churn from shifting ranks. This is the feed for "maybe other things later" — a dashboard, a diff over time, a CI gate, etc.
-    
 
-Each project carries a `scoreHistory` — an array of its last 10 neglect `score`s, so you can see a package trending better or worse over time. It's persisted by reading the previous `report.json`: a run on a **new calendar day** appends the current score, while a **same-day rerun replaces** the newest entry (using the report's `generatedAt`, so reruns don't pile up). Oldest drops off past 10. The top-level **`healthRatingHistory`** tracks the overall Health Rating the same way.
+Each project carries a `scoreHistory` — an array of its last 10 neglect `score`s, so you can see a package trending better or worse over time. It's persisted by reading the previous `report.json`: a run on a **new calendar day** appends the current score, while a **same-day rerun replaces** the newest entry (using the report's `generatedAt`, so reruns don't pile up). Oldest drops off past 10. The top-level **`healthRatingHistory`** is the Health Rating calculated from those same entries.
 
 **`scoreHistoryWeekly`** keeps the last score of each ISO week (Monday start, UTC) for 26 weeks, replacing its newest entry when a run lands in the week named by the top-level **`scoreHistoryWeeklyEnd`**. `node scripts/backfill-weekly-scores.js` rebuilds it from the git history of `docs/report.json`.
 

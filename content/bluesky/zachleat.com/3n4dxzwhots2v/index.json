@@ -1,6 +1,6 @@
 {
 	"counts": {
-		"likes": 37,
+		"likes": 38,
 		"reposts": 4,
 		"comments": 8,
 		"via": "bluesky"
@@ -230,10 +230,10 @@
 		{
 			"id": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gbjhyhk22l",
 			"parentId": 0,
-			"url": "https://bsky.app/profile/konnorrogers.com/post/3n4gbjhyhk22l",
+			"url": "https://bsky.app/profile/handle.invalid/post/3n4gbjhyhk22l",
 			"author": {
 				"name": "Konnor Rogers",
-				"url": "https://bsky.app/profile/konnorrogers.com",
+				"url": "https://bsky.app/profile/handle.invalid",
 				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:wlv2lek2tmwsfpob3r4mix7y/bafkreihcn5u3o5m6hmxjcmhzv2v3s6rltvslkcmxs2zlxi4rp6s77kybtm"
 			},
 			"date": "2026-12-11T20:52:30.782Z",
@@ -282,10 +282,10 @@
 		{
 			"id": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gczecxzs23",
 			"parentId": "at://did:plc:mvy6jvolas42qzt6yezkyzou/app.bsky.feed.post/3n4gcsysbrs2u",
-			"url": "https://bsky.app/profile/konnorrogers.com/post/3n4gczecxzs23",
+			"url": "https://bsky.app/profile/handle.invalid/post/3n4gczecxzs23",
 			"author": {
 				"name": "Konnor Rogers",
-				"url": "https://bsky.app/profile/konnorrogers.com",
+				"url": "https://bsky.app/profile/handle.invalid",
 				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:wlv2lek2tmwsfpob3r4mix7y/bafkreihcn5u3o5m6hmxjcmhzv2v3s6rltvslkcmxs2zlxi4rp6s77kybtm"
 			},
 			"date": "2026-12-11T21:19:17.548Z",
@@ -373,10 +373,10 @@
 		{
 			"id": "at://did:plc:wlv2lek2tmwsfpob3r4mix7y/app.bsky.feed.post/3n4gptrwzzc2l",
 			"parentId": "at://did:plc:mvy6jvolas42qzt6yezkyzou/app.bsky.feed.post/3n4gidtxcds2l",
-			"url": "https://bsky.app/profile/konnorrogers.com/post/3n4gptrwzzc2l",
+			"url": "https://bsky.app/profile/handle.invalid/post/3n4gptrwzzc2l",
 			"author": {
 				"name": "Konnor Rogers",
-				"url": "https://bsky.app/profile/konnorrogers.com",
+				"url": "https://bsky.app/profile/handle.invalid",
 				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:wlv2lek2tmwsfpob3r4mix7y/bafkreihcn5u3o5m6hmxjcmhzv2v3s6rltvslkcmxs2zlxi4rp6s77kybtm"
 			},
 			"date": "2026-12-12T01:08:49.154Z",
@@ -407,6 +407,19 @@
 			},
 			"date": "2026-12-15T12:12:38.913Z",
 			"content": "<p>missing the last line: \"ok but can we just lazy load mine and call it even\"</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4q2y3qswk2e",
+			"parentId": "at://did:plc:sqtuomocv5hc3jahcenget2h/app.bsky.feed.post/3n4pgdkx3222d",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4q2y3qswk2e",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-15T18:22:02.458Z",
+			"content": "<p>lazy loading is the spice of life!</p>",
 			"via": "bluesky"
 		}
 	]
