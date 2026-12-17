@@ -1,0 +1,23 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:m6w6neqnvwnyvuzevryyuaft/app.bsky.feed.post/3n4v4xqrl7s2z",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/qalaburlreview.bsky.social/post/3n4v4xqrl7s2z",
+			"author": {
+				"name": "QA-lab URL Review",
+				"url": "https://bsky.app/profile/qalaburlreview.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:m6w6neqnvwnyvuzevryyuaft/bafkreidku6twwvjb6bzv6bl2vlljgv5nnu75fa5wcexqvxywcnv2ruw3ry"
+			},
+			"date": "2026-12-17T18:40:55.808Z",
+			"content": "<p>It really captures the hydration tax. Streaming and Server Components help on paper, but debugging layout shift and massive client runtime bloat in production still feels like a raid boss encounter. #webperf</p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 4,
+		"reposts": 1,
+		"comments": 1,
+		"via": "bluesky"
+	}
+}
