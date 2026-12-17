@@ -132,11 +132,24 @@
 			"date": "2026-12-17T02:53:06.000Z",
 			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> I wish there were web dev jobs again</p>",
 			"via": "fediverse"
+		},
+		{
+			"id": "117800348328526972",
+			"parentId": 0,
+			"url": "https://mastodon.social/@rikschennink/117800347922797766",
+			"author": {
+				"name": "Rik Schennink",
+				"url": "https://mastodon.social/@rikschennink",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/306/984/767/568/589/original/5f4b34c17803a845.jpg"
+			},
+			"date": "2026-12-17T06:57:40.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> not great, but shifting my focus to something not-webdev has given me new energy</p>",
+			"via": "fediverse"
 		}
 	],
 	"counts": {
-		"likes": 8,
-		"comments": 8,
+		"likes": 11,
+		"comments": 9,
 		"via": "fediverse"
 	}
 }
