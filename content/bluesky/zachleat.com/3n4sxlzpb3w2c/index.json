@@ -1,0 +1,277 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:ikhamm6zxx2jptsa45lxomqm/app.bsky.feed.post/3n4sxp2yfwk2w",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/letorey.co.uk/post/3n4sxp2yfwk2w",
+			"author": {
+				"name": "Dave Letorey",
+				"url": "https://bsky.app/profile/letorey.co.uk",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ikhamm6zxx2jptsa45lxomqm/bafkreiapz7yy6r2xng7hv7ojihtdziz26n7n5gnhcduhluokxqmiqcv5zq"
+			},
+			"date": "2026-12-16T22:01:17.659Z",
+			"content": "<p>Very Excited</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:wjrpkham2fhwlxkthcch2sc2/app.bsky.feed.post/3n4sxvuy5ks2s",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/davatron5000.bsky.social/post/3n4sxvuy5ks2s",
+			"author": {
+				"name": "Dave Rupert",
+				"url": "https://bsky.app/profile/davatron5000.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:wjrpkham2fhwlxkthcch2sc2/bafkreig6jdzydan5pi5yieyq3nr4rcdepek63fr4izloda3c3nunf63spe"
+			},
+			"date": "2026-12-16T22:05:06.240Z",
+			"content": "<p>been merrier, tbh</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:uviwovtwaypg2lil4a6bdapd/app.bsky.feed.post/3n4sy7bxmls2y",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/alexis.deveria.com/post/3n4sy7bxmls2y",
+			"author": {
+				"name": "Fyrd",
+				"url": "https://bsky.app/profile/alexis.deveria.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:uviwovtwaypg2lil4a6bdapd/bafkreicyaylet46tvwsxvxntjgq2bfw7vk2b6d2j2uli62l3stgtpedjlu"
+			},
+			"date": "2026-12-16T22:10:21.844Z",
+			"content": "<p>Lotta feels after reading today's xkcd</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4syx67gjs2m",
+			"parentId": "at://did:plc:wjrpkham2fhwlxkthcch2sc2/app.bsky.feed.post/3n4sxvuy5ks2s",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4syx67gjs2m",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-16T22:23:43.212Z",
+			"content": "<p>same</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:dmgoddsemnyljdrp4jgt4dam/app.bsky.feed.post/3n4szbxzlps2j",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/mwdelaney.me/post/3n4szbxzlps2j",
+			"author": {
+				"name": "Michael",
+				"url": "https://bsky.app/profile/mwdelaney.me",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:dmgoddsemnyljdrp4jgt4dam/bafkreiceamr3su5jnraffld424q2i5vw3dap5aei43qliywmg7glbm6exi"
+			},
+			"date": "2026-12-16T22:29:45.827Z",
+			"content": "<p>I wish the training data to know that I feel fine</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:gsg6lzsdkl237vwwolnagnvd/app.bsky.feed.post/3n4sztvckrs22",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/benmillett.net/post/3n4sztvckrs22",
+			"private": true,
+			"date": "2026-12-16T22:39:46.956Z",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:go53xbllmkjw3vp65vmrcjol/app.bsky.feed.post/3n4t2b32vls2h",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/matthiasott.com/post/3n4t2b32vls2h",
+			"author": {
+				"name": "Matthias Ott",
+				"url": "https://bsky.app/profile/matthiasott.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:go53xbllmkjw3vp65vmrcjol/bafkreieo5fnndyymyv3oatblyfrlnsz5ubl2jpyk6yj3qc6hab2i5pinri"
+			},
+			"date": "2026-12-16T22:47:09.194Z",
+			"content": "<p>mishmash</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:go53xbllmkjw3vp65vmrcjol/app.bsky.feed.post/3n4t2ccaqnc2h",
+			"parentId": "at://did:plc:ikhamm6zxx2jptsa45lxomqm/app.bsky.feed.post/3n4sxp2yfwk2w",
+			"url": "https://bsky.app/profile/matthiasott.com/post/3n4t2ccaqnc2h",
+			"author": {
+				"name": "Matthias Ott",
+				"url": "https://bsky.app/profile/matthiasott.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:go53xbllmkjw3vp65vmrcjol/bafkreieo5fnndyymyv3oatblyfrlnsz5ubl2jpyk6yj3qc6hab2i5pinri"
+			},
+			"date": "2026-12-16T22:47:50.290Z",
+			"content": "<p>Are you going to see Massive Attack again, Dave?</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4t2cvcs4s2a",
+			"parentId": "at://did:plc:dmgoddsemnyljdrp4jgt4dam/app.bsky.feed.post/3n4szbxzlps2j",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4t2cvcs4s2a",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-16T22:48:10.280Z",
+			"content": "<p>mood LGTM</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4t2dtdff22a",
+			"parentId": "at://did:plc:go53xbllmkjw3vp65vmrcjol/app.bsky.feed.post/3n4t2b32vls2h",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4t2dtdff22a",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-16T22:48:41.757Z",
+			"content": "<p>bangers and mishmash?</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:ny4wl2lgdvgej5rzaxk45ccn/app.bsky.feed.post/3n4t2k2ibys2e",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/jonkuperman.com/post/3n4t2k2ibys2e",
+			"author": {
+				"name": "Jon Kuperman",
+				"url": "https://bsky.app/profile/jonkuperman.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ny4wl2lgdvgej5rzaxk45ccn/bafkreibcqknirreict4rvopgwy2irmaqjavazdnpdbo5l5p2oqjhrmvtrm"
+			},
+			"date": "2026-12-16T22:52:10.582Z",
+			"content": "<p>hopeful, anxious, tired (not in that order)</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:sttgf52vkk46f6yuknvqxvgh/app.bsky.feed.post/3n4t2onjobcw7",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/coryd.dev/post/3n4t2onjobcw7",
+			"author": {
+				"name": "Cory Dransfeldt",
+				"url": "https://bsky.app/profile/coryd.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:sttgf52vkk46f6yuknvqxvgh/bafkreibcmy5qz6bq64oq2awoi66f6u5qcshdq7jqlxonyjlb3ilc6udaee"
+			},
+			"date": "2026-12-16T22:54:59.000Z",
+			"content": "<p>Nostalgic because of xkcd and also excited to have two weeks off coming up</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:ikhamm6zxx2jptsa45lxomqm/app.bsky.feed.post/3n4t35bwmqs2d",
+			"parentId": "at://did:plc:go53xbllmkjw3vp65vmrcjol/app.bsky.feed.post/3n4t2ccaqnc2h",
+			"url": "https://bsky.app/profile/letorey.co.uk/post/3n4t35bwmqs2d",
+			"author": {
+				"name": "Dave Letorey",
+				"url": "https://bsky.app/profile/letorey.co.uk",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ikhamm6zxx2jptsa45lxomqm/bafkreiapz7yy6r2xng7hv7ojihtdziz26n7n5gnhcduhluokxqmiqcv5zq"
+			},
+			"date": "2026-12-16T23:02:55.925Z",
+			"content": "<p>Yes but that’s not until June.</p>\n<p><a href=\"https://letorey.co.uk/tags/costa-rica/\">letorey.co.uk/tags/costa-r...</a></p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:go53xbllmkjw3vp65vmrcjol/app.bsky.feed.post/3n4t36kw6i22j",
+			"parentId": "at://did:plc:ikhamm6zxx2jptsa45lxomqm/app.bsky.feed.post/3n4t35bwmqs2d",
+			"url": "https://bsky.app/profile/matthiasott.com/post/3n4t36kw6i22j",
+			"author": {
+				"name": "Matthias Ott",
+				"url": "https://bsky.app/profile/matthiasott.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:go53xbllmkjw3vp65vmrcjol/bafkreieo5fnndyymyv3oatblyfrlnsz5ubl2jpyk6yj3qc6hab2i5pinri"
+			},
+			"date": "2026-12-16T23:03:38.903Z",
+			"content": "<p>I knew that was the reason 😁</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xei4kpuuaogvgnvufre7wvjm/app.bsky.feed.post/3n4t3esc4ok2a",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/alvaromontoro.com/post/3n4t3esc4ok2a",
+			"author": {
+				"name": "Álvaro Montoro",
+				"url": "https://bsky.app/profile/alvaromontoro.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:xei4kpuuaogvgnvufre7wvjm/bafkreigphqyvgorv7zyiphugwgccquzbevo7hvxflrujfoy6qhee4o6goy"
+			},
+			"date": "2026-12-16T23:07:07.943Z",
+			"content": "<p>Honest answer or same answer when someone asks at work?</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:2cpnrefqsfucl4lvo3h2yzfh/app.bsky.feed.post/3n4tbtdnxsc2x",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/michaelwarren.dev/post/3n4tbtdnxsc2x",
+			"author": {
+				"name": "Michael Warren",
+				"url": "https://bsky.app/profile/michaelwarren.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:2cpnrefqsfucl4lvo3h2yzfh/bafkreihjas7hxnl55jz5wyra5qsv5ynmy2ewk7i3d66jolpljzf3pnu5ce"
+			},
+			"date": "2026-12-17T01:02:38.390Z",
+			"content": "<p>claude, how do i feel?</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:h4qem3f3cz6yvs3r3xvs634g/app.bsky.feed.post/3n4tgk5q6dc2b",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/kyleshevl.in/post/3n4tgk5q6dc2b",
+			"author": {
+				"name": "Kyle Shevlin (he/him)",
+				"url": "https://bsky.app/profile/kyleshevl.in",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:h4qem3f3cz6yvs3r3xvs634g/bafkreibtqcvpmu7362jx2vux6orvuv46qzqc52r2tagun4twi2kzvfxfau"
+			},
+			"date": "2026-12-17T02:26:58.885Z",
+			"content": "<p>Not great, you?</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:3igpi3ld7xp7qghifa4frpq6/app.bsky.feed.post/3n4tiwrurh22x",
+			"parentId": "at://did:plc:h4qem3f3cz6yvs3r3xvs634g/app.bsky.feed.post/3n4tgk5q6dc2b",
+			"url": "https://bsky.app/profile/cferdinandi.bsky.social/post/3n4tiwrurh22x",
+			"author": {
+				"name": "Chris Ferdinandi",
+				"url": "https://bsky.app/profile/cferdinandi.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:3igpi3ld7xp7qghifa4frpq6/bafkreigesw6pqw7k4vdepohvqgy5ej3vuz2m23mhhmbs3d7bhkapuxqg2e"
+			},
+			"date": "2026-12-17T03:09:50.146Z",
+			"content": "<p>Big same.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:3igpi3ld7xp7qghifa4frpq6/app.bsky.feed.post/3n4tke4ega22x",
+			"parentId": "at://did:plc:xei4kpuuaogvgnvufre7wvjm/app.bsky.feed.post/3n4t3esc4ok2a",
+			"url": "https://bsky.app/profile/cferdinandi.bsky.social/post/3n4tke4ega22x",
+			"author": {
+				"name": "Chris Ferdinandi",
+				"url": "https://bsky.app/profile/cferdinandi.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:3igpi3ld7xp7qghifa4frpq6/bafkreigesw6pqw7k4vdepohvqgy5ej3vuz2m23mhhmbs3d7bhkapuxqg2e"
+			},
+			"date": "2026-12-17T03:35:11.095Z",
+			"content": "<p>Mine is “meh” in both contexts, mostly because side I’ve stopped masking my ADHD.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:3igpi3ld7xp7qghifa4frpq6/app.bsky.feed.post/3n4tkff4zcc2x",
+			"parentId": "at://did:plc:2cpnrefqsfucl4lvo3h2yzfh/app.bsky.feed.post/3n4tbtdnxsc2x",
+			"url": "https://bsky.app/profile/cferdinandi.bsky.social/post/3n4tkff4zcc2x",
+			"author": {
+				"name": "Chris Ferdinandi",
+				"url": "https://bsky.app/profile/cferdinandi.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:3igpi3ld7xp7qghifa4frpq6/bafkreigesw6pqw7k4vdepohvqgy5ej3vuz2m23mhhmbs3d7bhkapuxqg2e"
+			},
+			"date": "2026-12-17T03:35:53.846Z",
+			"content": "<p>Too soon 😂</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:fgtasruwazisgfbzj3duasis/app.bsky.feed.post/3n4tmu5fs222c",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/lion-byte.com/post/3n4tmu5fs222c",
+			"author": {
+				"name": "lion-byte (mark)",
+				"url": "https://bsky.app/profile/lion-byte.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:fgtasruwazisgfbzj3duasis/bafkreihrl7cxh4pv7nnk5yigisjbzq4ob7akbfufml7luvv7mfa3m5uwn4"
+			},
+			"date": "2026-12-17T04:19:56.540Z",
+			"content": "<img src=\"https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/36/81/F1JHVquJ.gif?hh=498&amp;ww=398&amp;mp4=hIF1JyjTDv&amp;webm=v38DmqEAbEWh1YcGkC5\" alt=\"Exhausted Cat Lounging\">",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 20,
+		"comments": 12,
+		"via": "bluesky"
+	}
+}
