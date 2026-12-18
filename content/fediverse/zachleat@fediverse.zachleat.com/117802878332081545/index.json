@@ -1,7 +1,23 @@
 {
 	"counts": {
-		"likes": 6,
-		"reposts": 1,
+		"likes": 8,
+		"reposts": 2,
+		"comments": 1,
 		"via": "fediverse"
-	}
+	},
+	"comments": [
+		{
+			"id": "117806367708346857",
+			"parentId": 0,
+			"url": "https://toot.cafe/@guaca/117806367630836348",
+			"author": {
+				"name": "Estela Franco ⚡️",
+				"url": "https://toot.cafe/@guaca",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/337/710/142/849/059/original/4e236eadafb89fa7.jpeg"
+			},
+			"date": "2026-12-18T08:28:33.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> thank you!! 🤩</p>",
+			"via": "fediverse"
+		}
+	]
 }
