@@ -990,11 +990,193 @@
 			"date": "2026-12-17T17:29:03.740Z",
 			"content": "<p>Feeling good. Strange times, but we are able to shape the future, not to change the past. So I am looking forward to new adventures.</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xci5obi22u",
+			"parentId": "at://did:plc:54psnzd24pxw6lij3pxthrpn/app.bsky.feed.post/3n4uyx77k522s",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xci5obi22u",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T15:24:55.705Z",
+			"content": "<p>onward and upwards!!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xcj4xjjc2u",
+			"parentId": "at://did:plc:bm5d7drix5fs77sx44xbpyww/app.bsky.feed.post/3n4uye34sqk25",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xcj4xjjc2u",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T15:25:28.514Z",
+			"content": "<p>this is fun. fun is the word to describe this. super fun!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xcqwdnrk2u",
+			"parentId": "at://did:plc:xei4kpuuaogvgnvufre7wvjm/app.bsky.feed.post/3n4uxo3gqmk2m",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xcqwdnrk2u",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T15:29:50.007Z",
+			"content": "<p>Dang, if you’re anything like me you’re probably being too hard on yourself! Just keep your head up and try to make the right decisions in the spaces you can control ❤️</p>\n<p>DMs are open if you need to chat!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xct2ab7k2u",
+			"parentId": "at://did:plc:dmgoddsemnyljdrp4jgt4dam/app.bsky.feed.post/3n4uuajn74k2t",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xct2ab7k2u",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T15:31:01.199Z",
+			"content": "<p>I’m honored you remember that post!</p>\n<p>Real people are the best part of the web and that will continue to be true!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xcvtkf6c2u",
+			"parentId": "at://did:plc:7zrp7wgqyut5cvauw3f4mvfs/app.bsky.feed.post/3n4us4fific2l",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xcvtkf6c2u",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T15:32:34.854Z",
+			"content": "<p>It’s tough to recharge when stressed! Hope you have a good holiday!</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xcxrtbn22u",
+			"parentId": "at://did:plc:633y2eiibd2rdqfqxt5qpmqw/app.bsky.feed.post/3n4us3c6uxc2p",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xcxrtbn22u",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T15:33:40.157Z",
+			"content": "<img src=\"yq7S6PjE-tq9Exb7MuvSS.gif\" alt=\"Dog has cat’s head in mouth and moves it around annoyingly to the cat\">",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xcytpprs2u",
+			"parentId": "at://did:plc:rj7gcscy3x3vskk7y6f2nbx6/app.bsky.feed.post/3n4urxe57sk26",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xcytpprs2u",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T15:34:15.692Z",
+			"content": "<p>how many times have we said that since 2016 🥹</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:gzymh5fce2h7hvjm7vsqh2l4/app.bsky.feed.post/3n4xd2pf5ds2q",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/conr.dev/post/3n4xd2pf5ds2q",
+			"author": {
+				"name": "Conor 👨🏻‍💻",
+				"url": "https://bsky.app/profile/conr.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:gzymh5fce2h7hvjm7vsqh2l4/bafkreib4ikukb3dgaqkzdqekjbyjpqvwqd2x77hajbctauoequ2t274zdq"
+			},
+			"date": "2026-12-18T15:35:18.258Z",
+			"content": "<p>im a little hungry.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xd3pdm3s2u",
+			"parentId": "at://did:plc:gzymh5fce2h7hvjm7vsqh2l4/app.bsky.feed.post/3n4xd2pf5ds2q",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xd3pdm3s2u",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T15:35:51.763Z",
+			"content": "<p>*extreme mom voice* eat something, conor</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xd6e5cxk2b",
+			"parentId": "at://did:plc:f64vb5rx6mqokvtn3gbgtnkv/app.bsky.feed.post/3n4ushea5nc26",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xd6e5cxk2b",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T15:37:20.687Z",
+			"content": "<p>surely there is something there! I haven’t made it over the hump to it quite yet</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:mxmtax3ombozlbrejwqahtqj/app.bsky.feed.post/3n4xdetyiu22h",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xcj4xjjc2u",
+			"url": "https://bsky.app/profile/l422y.com/post/3n4xdetyiu22h",
+			"author": {
+				"name": "Larry Williamson (L422Y)",
+				"url": "https://bsky.app/profile/l422y.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:mxmtax3ombozlbrejwqahtqj/bafkreic4yyxlvszilyw32xjiyqy3wgi56gzhd5knwtcj4zpscv3d4urlae"
+			},
+			"date": "2026-12-18T15:40:58.633Z",
+			"content": "<img src=\"https://static.klipy.com/ii/4493325008d34b7bf8cd6813cd5c1619/f1/c1/rAfMjBJn6aaEVIcDLvX.gif?hh=279&amp;ww=498&amp;mp4=HrXWZPxNZFL63bAALCy&amp;webm=BthEU48ho2in\" alt=\"joker: we are going to have so much fun\">",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:gzymh5fce2h7hvjm7vsqh2l4/app.bsky.feed.post/3n4xdlh4xv22q",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xd3pdm3s2u",
+			"url": "https://bsky.app/profile/conr.dev/post/3n4xdlh4xv22q",
+			"author": {
+				"name": "Conor 👨🏻‍💻",
+				"url": "https://bsky.app/profile/conr.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:gzymh5fce2h7hvjm7vsqh2l4/bafkreib4ikukb3dgaqkzdqekjbyjpqvwqd2x77hajbctauoequ2t274zdq"
+			},
+			"date": "2026-12-18T15:44:40.029Z",
+			"content": "<p>tech industry right now:<br>\n“All right, you are a cook, can you farm?”</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:rj7gcscy3x3vskk7y6f2nbx6/app.bsky.feed.post/3n4xdq43rxs2m",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xcytpprs2u",
+			"url": "https://bsky.app/profile/peruvianidol.com/post/3n4xdq43rxs2m",
+			"author": {
+				"name": "Mike Aparicio",
+				"url": "https://bsky.app/profile/peruvianidol.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rj7gcscy3x3vskk7y6f2nbx6/bafkreic5ipu4lntspjmr7jhuqt2te5stqmqxn4vfr6gh4bzbkbjibbbhn4"
+			},
+			"date": "2026-12-18T15:47:16.223Z",
+			"content": "<p>I would love to just have an uneventful year for once. Not even a good year. 😅</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xeirzjo22a",
+			"parentId": "at://did:plc:rj7gcscy3x3vskk7y6f2nbx6/app.bsky.feed.post/3n4xdq43rxs2m",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n4xeirzjo22a",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-18T16:01:04.529Z",
+			"content": "<p>We can hope that 2027 is your year!</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 52,
-		"comments": 33,
+		"likes": 55,
+		"comments": 34,
 		"via": "bluesky"
 	}
 }

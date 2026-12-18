@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::zachleat/is-this-still-being-maintained
   type: github
   url: https://github.com/zachleat/is-this-still-being-maintained
-  importHash: 047300215466c0f9
+  importHash: 5e634aed3c725ae3
 ---
 # is-this-still-being-maintained
 
@@ -186,7 +186,7 @@ All GitHub and npm responses are cached to `.cache/` for `cacheDuration` (defaul
 ## Output
 
 -   **stdout**: a cumulative **Health Rating** headline, then a table sorted worst-first by score, colored (red ≥60, yellow ≥30).
--   **Health Rating** (`healthRating`, also a top-level field in `report.json`): the percentage of packages in non-archived repos that score below 10. Higher is better.
+-   **Health Rating** (`healthRating`, also a top-level field in `report.json`): 100 minus half a point for every full 10% of each package's score (a score of 40 subtracts 2), with a minimum of 0. Archived repos don't count. Higher is better.
 -   **`docs/report.json`** (directory set by `outputDir`, created if missing; override the full path with `--json`): `{ config, count, projects[] }`, each project carrying raw metrics + `score` + `breakdown`. Projects are sorted **alphabetically by package name** (not by score) so the file is stable to commit to source control — each package keeps its line across runs and diffs show real metric changes instead of churn from shifting ranks. This is the feed for "maybe other things later" — a dashboard, a diff over time, a CI gate, etc.
 
 Each project carries a `scoreHistory` — an array of its last 10 neglect `score`s, so you can see a package trending better or worse over time. It's persisted by reading the previous `report.json`: a run on a **new calendar day** appends the current score, while a **same-day rerun replaces** the newest entry (using the report's `generatedAt`, so reruns don't pile up). Oldest drops off past 10. The top-level **`healthRatingHistory`** is the Health Rating calculated from those same entries.

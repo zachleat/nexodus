@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::11ty/dev-server
   type: github
   url: https://github.com/11ty/dev-server
-  importHash: bca0c41a2abbad1d
+  importHash: 5534b010b7aede10
 ---
 ![11ty Logo](logo-github-gW5pow8pImUR.svg)
 
@@ -227,7 +227,7 @@ npm run test
         -   _Breaking:_ Live reload only accepts connections from pages on `localhost`, IP addresses, or hostnames in `allowedHosts`
     -   _Breaking:_ URLs must match the case of files on disk to match strictest case-sensitive servers (opt out with `caseSensitive: false`)
     -   _Breaking:_ Dotfiles (e.g. `.htaccess`) are no longer served, except under `/.well-known/` (opt out with `dotfiles: true`)
-    -   _Breaking:_ Symlinks that resolve outside the served directory are no longer served (opt out with `externalSymlinks: true`) (#177)
+    -   _Breaking:_ Symlinks that resolve outside the served directory are no longer served (opt out with `externalSymlinks: true`)
     -   Emulated passthrough copy skips files that passthrough copy wouldn’t copy (OS junk files like `.DS_Store`, and `dot`/`junk` copy options), via `setPassthroughCopies()` (`setAliases()` is deprecated)
     -   `liveReload` accepts `{ include, exclude }` URL patterns to limit live reload to matching pages (#53)
     -   Compresses text responses with Brotli or gzip (opt out with `compress: false`) (#162)
@@ -239,6 +239,6 @@ npm run test
     -   Adds TypeScript types
     -   _Breaking:_ Drops support for CLI `--domdiff=false`: use `--no-domdiff` instead.
     -   _Breaking:_ Bumps Node.js minimum to 22.15
-    -   Uses `chokidar@5` via [`@11ty/chokidar-with-glob-support`](https://www.npmjs.com/package/@11ty/chokidar-with-glob-support) (globs in `watch` are still supported)
+    -   Uses `chokidar@6` via [`@11ty/chokidar-with-glob-support`](https://www.npmjs.com/package/@11ty/chokidar-with-glob-support) (globs in `watch` are still supported)
 -   `v2.0.0`
     -   Bumps Node.js minimum to 18

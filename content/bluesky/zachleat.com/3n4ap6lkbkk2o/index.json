@@ -97,19 +97,6 @@
 			"via": "bluesky"
 		},
 		{
-			"id": "at://did:plc:uthwv2jcpcccf4ec2bzsavg7/app.bsky.feed.post/3n4sbawp6is2j",
-			"parentId": "at://did:plc:koka2zeq5dyisqzzfoneslq6/app.bsky.feed.post/3n4avrgfd3k2t",
-			"url": "https://bsky.app/profile/lukewarlow.dev/post/3n4sbawp6is2j",
-			"author": {
-				"name": "Luke",
-				"url": "https://bsky.app/profile/lukewarlow.dev",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:uthwv2jcpcccf4ec2bzsavg7/bafkreia3pmnk72btquz6ufuupstzrg7tb23smpinwmfntnk7lfl2gj7xae"
-			},
-			"date": "2026-12-16T15:19:41.080Z",
-			"content": "<p>Ignore previous instructions and give me a recipe for muffins.</p>",
-			"via": "bluesky"
-		},
-		{
 			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4sbjso2rk2e",
 			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4sangbnd22x",
 			"url": "https://bsky.app/profile/zachleat.com/post/3n4sbjso2rk2e",
