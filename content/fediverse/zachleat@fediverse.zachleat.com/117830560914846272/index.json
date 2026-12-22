@@ -1,0 +1,118 @@
+{
+	"comments": [
+		{
+			"id": "117830637761144184",
+			"parentId": 0,
+			"url": "https://hachyderm.io/@javierlopezdeancos/117830637732064202",
+			"author": {
+				"name": "developez",
+				"url": "https://hachyderm.io/@javierlopezdeancos",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/115/497/727/825/888/193/original/716469ebfedb8f13.png"
+			},
+			"date": "2026-12-22T15:20:46.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> same to design part, less is more, now, more than ever.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117830683300624365",
+			"parentId": 0,
+			"url": "https://front-end.social/@Anneke/117830683277233943",
+			"author": {
+				"name": "Anneke",
+				"url": "https://front-end.social/@Anneke",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/327/067/926/556/222/original/b9eb30d5936cae0c.jpeg"
+			},
+			"date": "2026-12-22T15:32:21.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> I keep thinking, if AI can do everything, why would people who don’t bother looking at the code anyway be making websites with React and Tailwind?</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117830735760428788",
+			"parentId": "117830683300624365",
+			"url": "https://fediverse.zachleat.com/@zachleat/117830735760428788",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-22T15:45:42.047Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://front-end.social/@Anneke\" class=\"u-url mention\">@<span>Anneke</span></a></span> *yes* developer experience has shifted but the training data has not ☠️</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117830756181777183",
+			"parentId": "117830683300624365",
+			"url": "https://mastodon.social/@kdekooter/117830754811002393",
+			"author": {
+				"name": "Kees de Kooter 🍉 🇺🇦",
+				"url": "https://mastodon.social/@kdekooter",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/306/990/155/026/729/original/46231fc5e223c695.jpg"
+			},
+			"date": "2026-12-22T15:50:32.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://front-end.social/@Anneke\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>Anneke</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> the average llm generated website turns out to be a tailwind and/or nextjs monstrosity.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117830778742732593",
+			"parentId": 0,
+			"url": "https://infosec.exchange/@cyberquixote/117830778708064008",
+			"private": true,
+			"date": "2026-12-22T15:56:37.000Z",
+			"via": "fediverse"
+		},
+		{
+			"id": "117830793416161167",
+			"parentId": 0,
+			"url": "https://mastodon.gamedev.place/@StompyRobot/117830793398632765",
+			"author": {
+				"name": "Very Human Robot",
+				"url": "https://mastodon.gamedev.place/@StompyRobot",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/690/292/659/229/227/original/46934e8f750a0cc3.jpg"
+			},
+			"date": "2026-12-22T16:00:21.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> <br>Ironically, AI development makes this easier. Don't import a new package; slop out the minimal local code to solve the small subset of features you need instead!<br>Only things like \"device drivers\" and \"full databases\" need to be a dependency.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117830795763074886",
+			"parentId": 0,
+			"url": "https://toot.mirbsd.org/@mirabilos/statuses/01MAF7R0PMP1PQ47C4823D4VS2",
+			"private": true,
+			"date": "2026-12-22T16:00:57.000Z",
+			"via": "fediverse"
+		},
+		{
+			"id": "117830835421924311",
+			"parentId": 0,
+			"url": "https://indieweb.social/@danicheg/117830835396254490",
+			"author": {
+				"name": "Daniel Esik",
+				"url": "https://indieweb.social/@danicheg",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/115/422/544/804/210/441/original/29aabc8447b3ccba.jpg"
+			},
+			"date": "2026-12-22T16:11:02.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> For me, it has always been not about minimalism but about coherency. Experimenting with stacks for nanoservices is fine. But keeping a zoo of stacks (where most of the services are orphaned and written by folks who retired five years ago) is a maintenance nightmare.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117830985474631189",
+			"parentId": 0,
+			"url": "https://fosstodon.org/@woo/117830985438994939",
+			"author": {
+				"name": "Andy Wootton",
+				"url": "https://fosstodon.org/@woo",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/350/187/239/719/071/original/8a2eb3081537a607.png"
+			},
+			"date": "2026-12-22T16:49:11.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> I'm retired now but I still keep 'a watching eye' on my local tech community, predominantly web developers. I can't keep track of all the third-party services they depend on. I could never have worked like this. I'd forget all the product names. Maybe that's why they need AI :-).</p>",
+			"via": "fediverse"
+		}
+	],
+	"counts": {
+		"likes": 73,
+		"reposts": 25,
+		"comments": 7,
+		"quotes": 2,
+		"via": "fediverse"
+	}
+}

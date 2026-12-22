@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::11ty/dev-server
   type: github
   url: https://github.com/11ty/dev-server
-  importHash: 5534b010b7aede10
+  importHash: 8952a7488d56459e
 ---
 ![11ty Logo](logo-github-gW5pow8pImUR.svg)
 
@@ -197,10 +197,12 @@ The injected client is available as `window.BuildAwesomeReload` (alias `window.E
 
 -   `buildawesome:reload` after every rebuild (including in-place updates), with `detail: { buildId, changed }`. `changed` is `false` when the rebuild didn’t touch the current page.
 -   `buildawesome:beforereload` before the current page is updated in place (not for CSS-only builds, full reloads, or unchanged pages), with `detail: { buildId, waitUntil(promise) }`. The update waits for promises passed to `waitUntil`, up to 1000ms.
+-   `buildawesome:beforefullreload` before a full page reload, with `detail: { via }`. Call `preventDefault()` to block it (for example, for unsaved edits or changed form controls); the client tries it again at the next rebuild.
 
 ```
 document.addEventListener("buildawesome:reload", (e) => console.log(e.detail.buildId, e.detail.changed));
 document.addEventListener("buildawesome:beforereload", (e) => e.detail.waitUntil(saveState()));
+document.addEventListener("buildawesome:beforefullreload", (e) => hasUnsavedEdits() && e.preventDefault());
 ```
 
 In-place updates only apply what changed in the HTML since the page was served, so attributes, text, and elements changed by page scripts are kept.
