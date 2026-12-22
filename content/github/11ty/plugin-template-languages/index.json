@@ -2,10 +2,10 @@
 	"counts": {
 		"stars": 9,
 		"forks": 7,
-		"issues": 61,
+		"issues": 62,
 		"pullRequests": 25,
-		"openIssues": 42,
-		"openPullRequests": 8,
+		"openIssues": 37,
+		"openPullRequests": 1,
 		"via": "github"
 	}
 }

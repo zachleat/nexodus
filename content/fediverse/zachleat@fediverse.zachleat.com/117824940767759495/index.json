@@ -1,7 +1,114 @@
 {
 	"counts": {
-		"likes": 5,
-		"reposts": 1,
+		"likes": 18,
+		"reposts": 3,
+		"comments": 2,
 		"via": "fediverse"
-	}
+	},
+	"comments": [
+		{
+			"id": "117825139291701183",
+			"parentId": 0,
+			"url": "https://mastodon.social/@kleinfreund/117825139134017456",
+			"author": {
+				"name": "Philipp Tootloff",
+				"url": "https://mastodon.social/@kleinfreund",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/287/804/437/227/104/original/cf0e31e8d330ec8c.png"
+			},
+			"date": "2026-12-21T16:02:24.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> you don’t exactly need to have done moderation to see the sense in that,  it if you did: you fucking know. I used to mod a few Twitch channels and my god that shit gets old real fast</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117825296563271365",
+			"parentId": 0,
+			"url": "https://mastodon.social/@Meyerweb/117825296152351384",
+			"author": {
+				"name": "Eric A. Meyer",
+				"url": "https://mastodon.social/@Meyerweb",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/305/000/855/309/234/original/8eb6102f7385d076.png"
+			},
+			"date": "2026-12-21T16:42:20.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> I’m a little wary of potential abuse vectors, though I certainly see the ways it would deal with existing abuse vectors.  I would like to know more!</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117825310080013238",
+			"parentId": "117825296563271365",
+			"url": "https://fediverse.zachleat.com/@zachleat/117825310080013238",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-21T16:45:52.735Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Meyerweb\" class=\"u-url mention\">@<span>Meyerweb</span></a></span> I think paired with existing controls around quoting, this would be a pretty great feature.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117825405132020651",
+			"parentId": "117825310080013238",
+			"url": "https://seocommunity.social/@simoncox/117825405095046399",
+			"author": {
+				"name": "Simon Cox :SEO:",
+				"url": "https://seocommunity.social/@simoncox",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/352/939/518/629/968/original/a158608258b60aba.png"
+			},
+			"date": "2026-12-21T17:10:02.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Meyerweb\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>Meyerweb</span></a></span> </p><p>I do miss comments on sites - many good things came of them - thinking back to the 2000’s when we did a lot of it before socials.  I turned mine off and switched to Discus for a few years then that broke but it did stop the spam for a while.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117825428863669728",
+			"parentId": "117825405132020651",
+			"url": "https://mastodon.social/@khalidabuhakmeh/117825428692204231",
+			"author": {
+				"name": "Khalid ⚡",
+				"url": "https://mastodon.social/@khalidabuhakmeh",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/296/176/354/255/607/original/7a50fef77f77d490.png"
+			},
+			"date": "2026-12-21T17:16:02.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://seocommunity.social/@simoncox\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>simoncox</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Meyerweb\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>Meyerweb</span></a></span> I had discus comments on my site, then realized they were injecting some pretty horrible ads and immediately took them out.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117825449103251009",
+			"parentId": "117825428863669728",
+			"url": "https://seocommunity.social/@simoncox/117825449072478160",
+			"author": {
+				"name": "Simon Cox :SEO:",
+				"url": "https://seocommunity.social/@simoncox",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/352/939/518/629/968/original/a158608258b60aba.png"
+			},
+			"date": "2026-12-21T17:21:13.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@khalidabuhakmeh\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>khalidabuhakmeh</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Meyerweb\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>Meyerweb</span></a></span> </p><p>Yeah - it was that though or endless spam. Broke mine when I refactored my site and changed the URLs - Discus could not cope with the redirects, despite new site maps and 301s in place. It was a total mess so was an easy choice to drop.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117825813048461535",
+			"parentId": "117825296563271365",
+			"url": "https://front-end.social/@AmeliaBR/117825813014135913",
+			"author": {
+				"name": "Amelia Bellamy-Royds",
+				"url": "https://front-end.social/@AmeliaBR",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/109/304/885/279/901/783/original/ac1081e7e8ac0f19.jpg"
+			},
+			"date": "2026-12-21T18:53:46.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Meyerweb\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>Meyerweb</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> I guess one question is whether deleting a reply actually *deletes* it, or just *detaches* it.</p><p>Detaching seems ideal. The reply would still exist in the replier's feed, and they could boost &amp; complain about censorship if they wanted, but it wouldn't be served up when other people look at the original.</p><p>On the Fediverse, I think that's probably the most you'd get anyway, since other server software wouldn't automatically respect a delete request.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117825988520752218",
+			"parentId": "117825813048461535",
+			"url": "https://fediverse.zachleat.com/@zachleat/117825988520752218",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-21T19:38:24.919Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://front-end.social/@AmeliaBR\" class=\"u-url mention\">@<span>AmeliaBR</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Meyerweb\" class=\"u-url mention\">@<span>Meyerweb</span></a></span> yeah! detaching would be a fine compromise!</p>",
+			"via": "fediverse"
+		}
+	]
 }

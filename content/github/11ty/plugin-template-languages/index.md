@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::11ty/plugin-template-languages
   type: github
   url: https://github.com/11ty/plugin-template-languages
-  importHash: 1ae86afc324f60da
+  importHash: beaa152bba7908ff
 ---
 # Official Template Language Plugins for Eleventy
 
@@ -25,3 +25,4 @@ metadata:
 -   [`@11ty/eleventy-plugin-vue` in `vue/`](https://github.com/11ty/plugin-template-languages/blob/HEAD/vue/README.md)
 -   [`@11ty/eleventy-plugin-svelte` in `svelte/`](https://github.com/11ty/plugin-template-languages/blob/HEAD/svelte/README.md)
 -   [`@11ty/eleventy-plugin-webc` in `webc/`](https://github.com/11ty/plugin-template-languages/blob/HEAD/webc/README.md)
+-   [`@11ty/eleventy-plugin-jsx` in `jsx/`](https://github.com/11ty/plugin-template-languages/blob/HEAD/jsx/README.md) (JSX and TSX with jsx-async-runtime, React or Preact)

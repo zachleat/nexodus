@@ -16,11 +16,11 @@ metadata:
   uuid: 11ty/import::github::zachleat/snow-fall
   type: github
   url: https://github.com/zachleat/snow-fall
-  importHash: 4d094d9b4f2d5105
+  importHash: 569557c34198fae7
 ---
 # `<snow-fall>`
 
-A web component to add snow to your web site (or to an element on your web site). Based off of [this Codepen](https://codepen.io/alphardex/pen/dyPorwJ) from [`alphardex`](https://codepen.io/alphardex).
+A web component to add snow to your web site. Based off of [this Codepen](https://codepen.io/alphardex/pen/dyPorwJ) from [`alphardex`](https://codepen.io/alphardex).
 
 -   [Demo](https://zachleat.github.io/snow-fall/demo.html)
 -   [Related blog post](https://www.zachleat.com/web/snow-fall/)
@@ -30,13 +30,7 @@ A web component to add snow to your web site (or to an element on your web site)
 ```
 <script type="module" src="snow-fall.js"></script>
 
-<!-- Add snow to the page -->
 <snow-fall></snow-fall>
-
-<!-- Add snow to the first child element -->
-<snow-fall>
-	<div style="width: 300px; height: 300px">
-</snow-fall>
 ```
 
 Installable from npm:
@@ -52,6 +46,14 @@ _Added in v1.0.3_
 ```
 <snow-fall text="❄️"></snow-fall>
 <!-- works with --snow-fall-size too -->
+```
+
+#### Use a random character for each snowflake
+
+_Added in v2.0.0_
+
+```
+<snow-fall text="❄️⛄" random></snow-fall>
 ```
 
 ### Use with `<is-land>`
@@ -87,11 +89,8 @@ _Added in v1.0.2_
 <snow-fall style="--snow-fall-size: 20px"></snow-fall>
 ```
 
-### Force the rendering mode (page/element)
+## Changelog
 
-_You probably don’t need this._
-
-```
-<snow-fall mode="page"></snow-fall>
-<snow-fall mode="element"></snow-fall>
-```
+-   `v2.0.0`: **Breaking:** removes element mode (`mode` attribute). Adds `random` attribute and a custom elements manifest.
+-   `v1.0.3`: Adds `text` attribute.
+-   `v1.0.2`: Adds `--snow-fall-size`.

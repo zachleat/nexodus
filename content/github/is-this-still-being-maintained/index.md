@@ -13,7 +13,7 @@ metadata:
   uuid: 11ty/import::github::zachleat/is-this-still-being-maintained
   type: github
   url: https://github.com/zachleat/is-this-still-being-maintained
-  importHash: 5e634aed3c725ae3
+  importHash: d3ee914895451105
 ---
 # is-this-still-being-maintained
 
@@ -145,6 +145,7 @@ Raw counts are deceptive: a busy flagship accrues issues _because_ it's popular.
 
 -   **Log-scaled** counts (`issuesSaturation` 300, `prsSaturation` 60), so a couple of items move the needle but a huge pile doesn't just peg the ceiling.
 -   **PR-weighted** (`backlogWeights`, default issues 0.3 / PRs 0.7): an ignored PR is a stronger "not maintained" signal than an open issue.
+-   **Type-weighted** (`issueTypeWeights`, default bug 1 / untyped 1 / task 0.5 / feature 0): GitHub's stock issue types say what an open issue is actually asking for. A bug report is real unaddressed work, a chore is half of one, and a feature request (type `Feature` or `Enhancement`) is a wish, so it never counts against a project. An untyped issue is assumed to be a bug until it's triaged.
 -   **Split across monorepos**: counts go to the root package when there is one, otherwise they are divided by the repo's published packages (`repoPackageCount`).
 
 (Security vulnerabilities are handled by a separate term — see below — because they should surface even on an actively-maintained repo.)

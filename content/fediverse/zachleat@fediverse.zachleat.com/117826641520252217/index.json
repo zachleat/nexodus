@@ -1,0 +1,43 @@
+{
+	"comments": [
+		{
+			"id": "117826650153507137",
+			"parentId": 0,
+			"url": "https://wandering.shop/@aredridel/117826649507390361",
+			"author": {
+				"name": "Mx. Aria Stewart",
+				"url": "https://wandering.shop/@aredridel",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/110/925/184/566/706/277/original/ca8a4a783665cbc0.jpeg"
+			},
+			"date": "2026-12-21T22:26:30.000Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.lfx.dev/@nodejs\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>nodejs</span></a></span> about friggin time.</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117826665806218461",
+			"parentId": "117826650153507137",
+			"url": "https://fediverse.zachleat.com/@zachleat/117826665806218461",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://fediverse.zachleat.com/@zachleat",
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/accounts/avatars/109/286/461/031/266/152/original/dc489c3746a44e00.png"
+			},
+			"date": "2026-12-21T22:30:39.475Z",
+			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://wandering.shop/@aredridel\" class=\"u-url mention\">@<span>aredridel</span></a></span> even if it is a very long time coming I do think this reaction could be improved somewhat 😅</p>",
+			"via": "fediverse"
+		},
+		{
+			"id": "117826678088068191",
+			"parentId": 0,
+			"url": "https://front-end.social/@ashur/117826678066716006",
+			"private": true,
+			"date": "2026-12-21T22:33:46.000Z",
+			"via": "fediverse"
+		}
+	],
+	"counts": {
+		"likes": 3,
+		"comments": 2,
+		"via": "fediverse"
+	}
+}

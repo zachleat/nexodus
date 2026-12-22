@@ -14,7 +14,7 @@ metadata:
   uuid: 11ty/import::github::11ty/import
   type: github
   url: https://github.com/11ty/import
-  importHash: 1309f348dbde3fd3
+  importHash: cad9fecf280b23e4
 ---
 # `@11ty/import`
 
@@ -169,9 +169,6 @@ npx @11ty/import jsonfeed https://www.manton.org/feed.json
 ```
 # Import Atom feed posts
 npx @11ty/import atom https://www.11ty.dev/blog/feed.xml
-
-# Import GitHub releases (via Atom)
-npx @11ty/import atom https://github.com/11ty/eleventy/releases.atom
 ```
 
 #### RSS Feeds

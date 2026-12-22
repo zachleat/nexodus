@@ -1,0 +1,23 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:d226uai62gbyh7obmr6dht7p/app.bsky.feed.post/3n57pkbqwmc2d",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/boneskull.dev/post/3n57pkbqwmc2d",
+			"author": {
+				"name": "boneskull",
+				"url": "https://bsky.app/profile/boneskull.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:d226uai62gbyh7obmr6dht7p/bafkreigmtrjozytnpffhdahjj5or6qgxqlbtrs25zducyoqlgysat2whky"
+			},
+			"date": "2026-12-21T23:40:03.645Z",
+			"content": "<p><a href=\"https://bsky.app/profile/did:plc:6n7eqduebxgrrpr3ibge7sbj\">@kriskowal.com</a> more work has appeared</p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 5,
+		"reposts": 1,
+		"comments": 1,
+		"via": "bluesky"
+	}
+}

@@ -13,22 +13,25 @@ metadata:
   uuid: 11ty/import::github::11ty/eleventy-utils
   type: github
   url: https://github.com/11ty/eleventy-utils
-  importHash: fab168b0eef2740e
+  importHash: 35a632958d4b8bbd
 ---
 ![eleventy Logo](logo-github-kLfaL7otOeRT.png)
 
 # 11ty Ecosystem Utilities
 
 -   [`@11ty/eleventy-utils` in `utils/`](https://github.com/11ty/eleventy-utils/blob/HEAD/utils/)
+-   [`@11ty/lodash-custom` in `lodash-custom/`](https://github.com/11ty/eleventy-utils/blob/HEAD/lodash-custom/) (only used by core)
 -   [`@11ty/node-version-check` in `node-version-check/`](https://github.com/11ty/eleventy-utils/blob/HEAD/node-version-check/)
 -   [`@11ty/dependency-tree` in `parse-deps/`](https://github.com/11ty/eleventy-utils/blob/HEAD/parse-deps/)
     -   Features from both [`@11ty/dependency-tree-esm`](https://www.npmjs.com/package/@11ty/dependency-tree-esm) and [`@11ty/dependency-tree-typescript`](https://www.npmjs.com/package/@11ty/dependency-tree-typescript) are now available in `@11ty/dependency-tree` v5.0.0+.
 -   [`@11ty/chokidar-with-glob-support` in `chokidar-with-glob-support/`](https://github.com/11ty/eleventy-utils/blob/HEAD/chokidar-with-glob-support/)
--   [`@11ty/lodash-custom` in `lodash-custom/`](https://github.com/11ty/eleventy-utils/blob/HEAD/lodash-custom/)
--   [`@11ty/posthtml` in `posthtml/`](https://github.com/11ty/eleventy-utils/blob/HEAD/posthtml/)
 -   [`@11ty/posthtml-core` in `posthtml-core/`](https://github.com/11ty/eleventy-utils/blob/HEAD/posthtml-core/)
--   [`@11ty/posthtml-match-selector` in `posthtml-match-selector/`](https://github.com/11ty/eleventy-utils/blob/HEAD/posthtml-match-selector/)
 -   [`@11ty/posthtml-urls` in `posthtml-urls/`](https://github.com/11ty/eleventy-utils/blob/HEAD/posthtml-urls/)
+
+## Secondary
+
+-   [`@11ty/posthtml` in `posthtml/`](https://github.com/11ty/eleventy-utils/blob/HEAD/posthtml/) (`@11ty/posthtml-core` preferred)
+-   [`@11ty/posthtml-match-selector` in `posthtml-match-selector/`](https://github.com/11ty/eleventy-utils/blob/HEAD/posthtml-match-selector/) (now bundled with `@11ty/posthtml` and `@11ty/posthtml-core`)
 
 ## Tests
 
