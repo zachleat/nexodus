@@ -5,9 +5,9 @@
 			"parentId": 0,
 			"url": "https://hachyderm.io/@javierlopezdeancos/117830637732064202",
 			"author": {
-				"name": "developez",
+				"name": "Developez",
 				"url": "https://hachyderm.io/@javierlopezdeancos",
-				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/115/497/727/825/888/193/original/716469ebfedb8f13.png"
+				"avatarUrl": "https://cdn.masto.host/fediversezachleatcom/cache/accounts/avatars/115/497/727/825/888/193/original/9803564c0bf127a3.png"
 			},
 			"date": "2026-12-22T15:20:46.000Z",
 			"content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://fediverse.zachleat.com/@zachleat\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>zachleat</span></a></span> same to design part, less is more, now, more than ever.</p>",
@@ -109,8 +109,8 @@
 		}
 	],
 	"counts": {
-		"likes": 73,
-		"reposts": 25,
+		"likes": 92,
+		"reposts": 29,
 		"comments": 7,
 		"quotes": 2,
 		"via": "fediverse"

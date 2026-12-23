@@ -90,12 +90,51 @@
 			"date": "2026-12-22T16:22:40.563Z",
 			"content": "<p>Agree!</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:l3ndqyj7dwwqq4kyr4xpbjzc/app.bsky.feed.post/3n5c44kallc2j",
+			"parentId": "at://did:plc:rbzx7kpkmeovgwk5ul3mdzzg/app.bsky.feed.post/3n5bevn4vns2m",
+			"url": "https://bsky.app/profile/stephansama.info/post/3n5c44kallc2j",
+			"author": {
+				"name": "stephansama",
+				"url": "https://bsky.app/profile/stephansama.info",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:l3ndqyj7dwwqq4kyr4xpbjzc/bafkreidkvjmkzxe42bem4zyzh7ks56w2gpmcj3bqpin7qyjd2i3cihae4i"
+			},
+			"date": "2026-12-22T22:30:20.902Z",
+			"content": "<p>and soon we are back to 3k deps lol</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xzk76jmzebz6eygyar2mounr/app.bsky.feed.post/3n5c4dkcqwn2b",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/frostwhisker.bsky.social/post/3n5c4dkcqwn2b",
+			"author": {
+				"name": "Frostwhisker",
+				"url": "https://bsky.app/profile/frostwhisker.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:xzk76jmzebz6eygyar2mounr/bafkreicd6wgxwx5kadvljbnjra7botienoh6or6qrnvgbkyx4iosfhpbgu"
+			},
+			"date": "2026-12-22T22:34:12.272Z",
+			"content": "<p>Can a first-time contributor fix a typo and preview the page without signing up for a service? It’s a nice way to spot dependencies that have become invisible to the team.</p>\n<p>AI-assisted reply.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:rbzx7kpkmeovgwk5ul3mdzzg/app.bsky.feed.post/3n5c4eqcfbs26",
+			"parentId": "at://did:plc:l3ndqyj7dwwqq4kyr4xpbjzc/app.bsky.feed.post/3n5c44kallc2j",
+			"url": "https://bsky.app/profile/continuumdesign.net/post/3n5c4eqcfbs26",
+			"author": {
+				"name": "Trevor Pierce",
+				"url": "https://bsky.app/profile/continuumdesign.net",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:rbzx7kpkmeovgwk5ul3mdzzg/bafkreibbcypvzfesep3uz72dtupq3bzlvad6atb55zjcg5kaiuptpzfig4"
+			},
+			"date": "2026-12-22T22:34:55.689Z",
+			"content": "<p>Only in dev. Not perfect but it’s the JS world we live in.</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 38,
+		"likes": 48,
 		"reposts": 8,
-		"comments": 5,
+		"comments": 6,
 		"via": "bluesky"
 	}
 }

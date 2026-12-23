@@ -17,7 +17,7 @@ metadata:
   uuid: 11ty/import::github::11ty/plugin-rss
   type: github
   url: https://github.com/11ty/plugin-rss
-  importHash: deffc73f4135a0fb
+  importHash: 7d37316a35111a9a
 tags:
   - eleventy
   - eleventy-plugin
@@ -50,5 +50,5 @@ _[The full `eleventy-plugin-rss` documentation is on 11ty.dev](https://www.11ty.
 npm run test
 ```
 
--   We use the [ava JavaScript test runner](https://github.com/avajs/ava) ([Assertions documentation](https://github.com/avajs/ava/blob/master/docs/03-assertions.md))
+-   We use the [Node.js test runner](https://nodejs.org/api/test.html) ([Assertions documentation](https://nodejs.org/api/assert.html))
 -   ℹ️ To keep tests fast, thou shalt try to avoid writing files in tests.
