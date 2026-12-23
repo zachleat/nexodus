@@ -129,12 +129,25 @@
 			"date": "2026-12-22T22:34:55.689Z",
 			"content": "<p>Only in dev. Not perfect but it’s the JS world we live in.</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:ck5m4wrsqkbrcksa2o2t35te/app.bsky.feed.post/3n5du6t7edc27",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/planespolymath.bsky.social/post/3n5du6t7edc27",
+			"author": {
+				"name": "planespolymath.bsky.social",
+				"url": "https://bsky.app/profile/planespolymath.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck5m4wrsqkbrcksa2o2t35te/bafkreicicr4j3ujggzgpdpkzipzdvomkr2xymmmqqgbbgx5s2zik5i7xu4"
+			},
+			"date": "2026-12-23T15:13:46.954Z",
+			"content": "<p>This is part of why I love Go so much - the amount of stuff you can get away with using only the standard library makes me feel so good about the longevity of my projects!</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 50,
+		"likes": 52,
 		"reposts": 8,
-		"comments": 6,
+		"comments": 7,
 		"via": "bluesky"
 	}
 }

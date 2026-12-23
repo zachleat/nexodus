@@ -1,0 +1,22 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:koka2zeq5dyisqzzfoneslq6/app.bsky.feed.post/3n5dzdcks2s26",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/x-tahosin.bsky.social/post/3n5dzdcks2s26",
+			"author": {
+				"name": "S M Tahosin",
+				"url": "https://bsky.app/profile/x-tahosin.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:koka2zeq5dyisqzzfoneslq6/bafkreiedrq5hljmmgd2pbghzhi4psenlmjkprgve7qn6rt5sa6gsuuxzje"
+			},
+			"date": "2026-12-23T16:45:45.984Z",
+			"content": "<p>The timing is rough too. A lot of teams are trying to freeze changes for the holidays, then an audit warning turns a quiet week into dependency triage.</p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 9,
+		"comments": 1,
+		"via": "bluesky"
+	}
+}
