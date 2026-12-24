@@ -1125,13 +1125,8 @@
 			"id": "at://did:plc:mxmtax3ombozlbrejwqahtqj/app.bsky.feed.post/3n4xdetyiu22h",
 			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n4xcj4xjjc2u",
 			"url": "https://bsky.app/profile/l422y.com/post/3n4xdetyiu22h",
-			"author": {
-				"name": "Larry Williamson (L422Y)",
-				"url": "https://bsky.app/profile/l422y.com",
-				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:mxmtax3ombozlbrejwqahtqj/bafkreic4yyxlvszilyw32xjiyqy3wgi56gzhd5knwtcj4zpscv3d4urlae"
-			},
+			"private": true,
 			"date": "2026-12-18T15:40:58.633Z",
-			"content": "<img src=\"https://static.klipy.com/ii/4493325008d34b7bf8cd6813cd5c1619/f1/c1/rAfMjBJn6aaEVIcDLvX.gif?hh=279&amp;ww=498&amp;mp4=HrXWZPxNZFL63bAALCy&amp;webm=BthEU48ho2in\" alt=\"joker: we are going to have so much fun\">",
 			"via": "bluesky"
 		},
 		{
