@@ -12,11 +12,24 @@
 			"date": "2026-12-23T16:45:45.984Z",
 			"content": "<p>The timing is rough too. A lot of teams are trying to freeze changes for the holidays, then an audit warning turns a quiet week into dependency triage.</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:4p7hc6uwbumw2tqamaatnt2y/app.bsky.feed.post/3n5emaz4fzm2s",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/robertstowe.com/post/3n5emaz4fzm2s",
+			"author": {
+				"name": "Robert Stowe",
+				"url": "https://bsky.app/profile/robertstowe.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:4p7hc6uwbumw2tqamaatnt2y/bafkreifrrxq7sgb55viuzdn36esbnpakct3wpixqjxy3b55kxmeb7cqz2u"
+			},
+			"date": "2026-12-23T22:24:29.835Z",
+			"content": "<p>In my experience the patching is the easy half of a week like this. The hard half is the triage, since most of the red count is build-time dependencies with no reachable path, and someone still has to say so convincingly to everyone who only sees the number.</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 9,
-		"comments": 1,
+		"likes": 12,
+		"comments": 2,
 		"via": "bluesky"
 	}
 }
