@@ -23,7 +23,7 @@ metadata:
   uuid: 11ty/import::github::11ty/buildawesome
   type: github
   url: https://github.com/11ty/buildawesome
-  importHash: 4e87a07c2860547a
+  importHash: a5168de9a440a1f2
 tags:
   - blog-engine
   - documentation-tool
@@ -49,7 +49,7 @@ Works with HTML, Markdown, JavaScript, Liquid, Nunjucks, with addons for WebC, S
 -   Follow [on GitHub](https://github.com/11ty)
 -   Watch us [on YouTube](https://www.youtube.com/c/EleventyVideo)
 -   Chat on [Discord](https://www.11ty.dev/blog/discord/)
--   Latest: [![npm Version](eleventy-nc03yCXDZHvS.svg)](https://www.npmjs.com/package/@11ty/eleventy)
+-   Latest: [![npm Version](https://img.shields.io/npm/v/@11ty/eleventy.svg?style=for-the-badge)](https://www.npmjs.com/package/@11ty/eleventy)
 
 ## Installation
 

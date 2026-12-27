@@ -17,7 +17,7 @@ metadata:
   uuid: 11ty/import::github::11ty/fetch
   type: github
   url: https://github.com/11ty/fetch
-  importHash: d4fd627979e6eebe
+  importHash: fdc9c9d4d9fd3970
 tags:
   - cache
   - eleventy
@@ -43,7 +43,7 @@ This plugin can save any kind of asset—JSON, HTML, images, videos, etc.
 -   Find more [Eleventy plugins](https://www.11ty.dev/docs/plugins/).
 -   Please star [Eleventy on GitHub](https://github.com/11ty/eleventy/), follow [@eleven\_ty](https://twitter.com/eleven_ty) on Twitter, and support [11ty on Open Collective](https://opencollective.com/11ty)
 
-[![npm Version](eleventy-fetch-JYjWrUOUHxWC.svg)](https://www.npmjs.com/package/@11ty/eleventy-fetch) [![GitHub issues](eleventy-fetch-7MHJd23nhOoV.svg)](https://github.com/11ty/eleventy/issues)
+[![npm Version](eleventy-fetch-JYjWrUOUHxWC.svg)](https://www.npmjs.com/package/@11ty/eleventy-fetch) [![GitHub issues](https://img.shields.io/github/issues/11ty/eleventy-fetch.svg?style=for-the-badge)](https://github.com/11ty/eleventy/issues)
 
 ## Installation
 

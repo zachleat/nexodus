@@ -12,7 +12,7 @@ metadata:
   uuid: 11ty/import::github::11ty/eleventy-plugin-vite
   type: github
   url: https://github.com/11ty/eleventy-plugin-vite
-  importHash: 5d4b8e148931cbc4
+  importHash: 3989d64510449799
 ---
 ![11ty Logo](logo-github-gW5pow8pImUR.svg)  ![Vite logo](https-vite.dev-logo-feVWIzxR4tyk.svg)
 
@@ -34,7 +34,7 @@ This plugin:
 -   [11ty on npm](https://www.npmjs.com/org/11ty)
 -   [11ty on GitHub](https://github.com/11ty)
 
-[![npm Version](eleventy-plugin-vite-XLFPio5xz6AP.svg)](https://www.npmjs.com/package/@11ty/eleventy-plugin-vite)
+[![npm Version](https://img.shields.io/npm/v/@11ty/eleventy-plugin-vite.svg?style=for-the-badge)](https://www.npmjs.com/package/@11ty/eleventy-plugin-vite)
 
 ## Installation
 
