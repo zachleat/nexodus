@@ -142,12 +142,25 @@
 			"date": "2026-12-23T15:13:46.954Z",
 			"content": "<p>This is part of why I love Go so much - the amount of stuff you can get away with using only the standard library makes me feel so good about the longevity of my projects!</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:wjzw74n44kuehrcwoqerbuvn/app.bsky.feed.post/3n5lv5jv4zs2h",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/heydonworks.com/post/3n5lv5jv4zs2h",
+			"author": {
+				"name": "Large Heydon Collider",
+				"url": "https://bsky.app/profile/heydonworks.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:wjzw74n44kuehrcwoqerbuvn/bafkreifxvjlj3ymm4p7tfugtjnylsepgvflqzwa347mx3abzogtqs4lfaq"
+			},
+			"date": "2026-12-26T19:52:15.275Z",
+			"content": "<p>*koolaid man entrance*</p>\n<p>Hyperblam is just native web components. No dependencies, juse Web Audio API + HTML. <a href=\"https://hyperblam.how\">hyperblam.how</a></p>\n<p>*awkward koolaid man exit*</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 52,
+		"likes": 60,
 		"reposts": 8,
-		"comments": 7,
+		"comments": 8,
 		"via": "bluesky"
 	}
 }
