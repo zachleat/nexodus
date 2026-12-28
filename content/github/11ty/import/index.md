@@ -14,11 +14,11 @@ metadata:
   uuid: 11ty/import::github::11ty/import
   type: github
   url: https://github.com/11ty/import
-  importHash: cad9fecf280b23e4
+  importHash: 7bda69022364e730
 ---
 # `@11ty/import`
 
-A small utility (and CLI) to import content files from various content sources. Requires Node 20.19 or newer.
+A small utility (and CLI) to import content files from various content sources. Requires Node 22.15 or newer.
 
 ## Features
 
