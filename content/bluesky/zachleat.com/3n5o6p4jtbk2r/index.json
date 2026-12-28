@@ -1,7 +1,23 @@
 {
 	"counts": {
-		"likes": 29,
-		"reposts": 2,
+		"likes": 34,
+		"reposts": 3,
+		"comments": 1,
 		"via": "bluesky"
-	}
+	},
+	"comments": [
+		{
+			"id": "at://did:plc:koka2zeq5dyisqzzfoneslq6/app.bsky.feed.post/3n5pattuzok2k",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/x-tahosin.bsky.social/post/3n5pattuzok2k",
+			"author": {
+				"name": "S M Tahosin",
+				"url": "https://bsky.app/profile/x-tahosin.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:koka2zeq5dyisqzzfoneslq6/bafkreiedrq5hljmmgd2pbghzhi4psenlmjkprgve7qn6rt5sa6gsuuxzje"
+			},
+			"date": "2026-12-28T03:59:34.331Z",
+			"content": "<p>yeah, brightness as an ad trick is rough. the rest of the screen looks dim on purpose, so your eyes get pulled there whether you want it or not</p>",
+			"via": "bluesky"
+		}
+	]
 }
