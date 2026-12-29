@@ -53,14 +53,6 @@
 			"via": "fediverse"
 		},
 		{
-			"id": "117830778742732593",
-			"parentId": 0,
-			"url": "https://infosec.exchange/@cyberquixote/117830778708064008",
-			"private": true,
-			"date": "2026-12-22T15:56:37.000Z",
-			"via": "fediverse"
-		},
-		{
 			"id": "117830793416161167",
 			"parentId": 0,
 			"url": "https://mastodon.gamedev.place/@StompyRobot/117830793398632765",
@@ -124,7 +116,7 @@
 	"counts": {
 		"likes": 101,
 		"reposts": 30,
-		"comments": 8,
+		"comments": 7,
 		"quotes": 2,
 		"via": "fediverse"
 	}

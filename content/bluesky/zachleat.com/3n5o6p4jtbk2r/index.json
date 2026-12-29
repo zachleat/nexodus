@@ -2,7 +2,7 @@
 	"counts": {
 		"likes": 37,
 		"reposts": 3,
-		"comments": 1,
+		"comments": 2,
 		"via": "bluesky"
 	},
 	"comments": [
@@ -17,6 +17,19 @@
 			},
 			"date": "2026-12-28T03:59:34.331Z",
 			"content": "<p>yeah, brightness as an ad trick is rough. the rest of the screen looks dim on purpose, so your eyes get pulled there whether you want it or not</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:m2oc5gazxsoh2ad6b3yakkrq/app.bsky.feed.post/3n5t6l6jl7c24",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/someonedesignedthis.com/post/3n5t6l6jl7c24",
+			"author": {
+				"name": "Someone Designed This",
+				"url": "https://bsky.app/profile/someonedesignedthis.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:m2oc5gazxsoh2ad6b3yakkrq/bafkreihvl3jml5cyvvgetp4auxuzbe7sdm4uc3w75imaxnslifmmngsayq"
+			},
+			"date": "2026-12-29T17:29:34.969Z",
+			"content": "<p>wait, the ads get to be brighter than everything else? who agreed to that</p>",
 			"via": "bluesky"
 		}
 	]
