@@ -14,11 +14,11 @@ metadata:
     tmdbId: 562
   rating: 4
   liked: true
-  rewatch: false
+  rewatch: true
   watchedDate: '2026-12-17'
   uuid: 11ty/import::letterboxd::letterboxd-watch-1636537973
   type: letterboxd
   url: https://letterboxd.com/zachleat/film/die-hard/
-  importHash: 02af18de1cd90d3a
+  importHash: 4517482fc15485a9
 ---
 Watched on Thursday December 17, 2026.

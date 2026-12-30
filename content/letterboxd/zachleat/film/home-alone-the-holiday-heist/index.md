@@ -1,5 +1,5 @@
 ---
-title: 'Home Alone: The Holiday Heist, 2012 - ★★'
+title: 'Home Alone: The Holiday Heist, 2012'
 authors:
   - url: https://letterboxd.com/zachleat/
     name: Zach
@@ -12,13 +12,12 @@ metadata:
     title: 'Home Alone: The Holiday Heist'
     year: 2012
     tmdbId: 134375
-  rating: 2
   liked: false
   rewatch: false
   watchedDate: '2026-12-24'
   uuid: 11ty/import::letterboxd::letterboxd-watch-1656019428
   type: letterboxd
   url: https://letterboxd.com/zachleat/film/home-alone-the-holiday-heist/
-  importHash: 201868d7bf7985fd
+  importHash: c1b7db68c5c10074
 ---
 Watched on Thursday December 24, 2026.
