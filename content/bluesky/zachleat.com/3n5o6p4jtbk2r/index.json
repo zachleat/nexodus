@@ -31,6 +31,32 @@
 			"date": "2026-12-29T17:29:34.969Z",
 			"content": "<p>wait, the ads get to be brighter than everything else? who agreed to that</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n5vjdwne522z",
+			"parentId": "at://did:plc:m2oc5gazxsoh2ad6b3yakkrq/app.bsky.feed.post/3n5t6l6jl7c24",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n5vjdwne522z",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-30T15:47:42.459Z",
+			"content": "<p>someone at Amazon implemented and signed off on it, in this specific case</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:m2oc5gazxsoh2ad6b3yakkrq/app.bsky.feed.post/3n5vjhogwws2y",
+			"parentId": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n5vjdwne522z",
+			"url": "https://bsky.app/profile/someonedesignedthis.com/post/3n5vjhogwws2y",
+			"author": {
+				"name": "Someone Designed This",
+				"url": "https://bsky.app/profile/someonedesignedthis.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:m2oc5gazxsoh2ad6b3yakkrq/bafkreihvl3jml5cyvvgetp4auxuzbe7sdm4uc3w75imaxnslifmmngsayq"
+			},
+			"date": "2026-12-30T15:49:48.078Z",
+			"content": "<p>That is crazy. Unfortunately, dark patterns are all over most digital products.</p>",
+			"via": "bluesky"
 		}
 	]
 }

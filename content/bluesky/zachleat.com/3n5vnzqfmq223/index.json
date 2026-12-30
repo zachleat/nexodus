@@ -1,0 +1,191 @@
+{
+	"comments": [
+		{
+			"id": "at://did:plc:bs6iajvbfi3qflp2b4oas5nk/app.bsky.feed.post/3n5vobjjp6c2w",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/990000.bsky.social/post/3n5vobjjp6c2w",
+			"author": {
+				"name": "990000",
+				"url": "https://bsky.app/profile/990000.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:bs6iajvbfi3qflp2b4oas5nk/bafkreidnmolqsxip7epijzarkdaif6o43rrrlcj7hihzd6wr56qpqmocey"
+			},
+			"date": "2026-12-30T17:15:50.309Z",
+			"content": "<p>There’s so much suspicious stuff but what are the giveaways? I find it even hard to trust even if the profiles match real people. Like, some of the tone is super weird.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:mxmtax3ombozlbrejwqahtqj/app.bsky.feed.post/3n5voc72swk23",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/l422y.com/post/3n5voc72swk23",
+			"author": {
+				"name": "Larry Williamson (L422Y)",
+				"url": "https://bsky.app/profile/l422y.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:mxmtax3ombozlbrejwqahtqj/bafkreic4yyxlvszilyw32xjiyqy3wgi56gzhd5knwtcj4zpscv3d4urlae"
+			},
+			"date": "2026-12-30T17:16:12.891Z",
+			"content": "<p>Absolutely 😜</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:6kvy5yy2fbqnelglhz5a7a7o/app.bsky.feed.post/3n5vodfkb6k2a",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/konnaire.bsky.social/post/3n5vodfkb6k2a",
+			"author": {
+				"name": "konnaire",
+				"url": "https://bsky.app/profile/konnaire.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:6kvy5yy2fbqnelglhz5a7a7o/bafkreiao7oqru42aqaazpv3tw4yxxgfgnyg3i4otqrpnfqjgj6xnflotsy"
+			},
+			"date": "2026-12-30T17:16:53.242Z",
+			"content": "<p>About half my likes at any given time are from cartoon dogs so it's like Sophie's choice</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xn2qgs4cqoakflnlzlvgsmzw/app.bsky.feed.post/3n5vodk7kjk2p",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/jmhobbs.dev/post/3n5vodk7kjk2p",
+			"author": {
+				"name": "Hobbs",
+				"url": "https://bsky.app/profile/jmhobbs.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:xn2qgs4cqoakflnlzlvgsmzw/bafkreibp53s7cqgjgtaxdlrs7kstmtgfxzxcm4kusfkosx5kv7lu6uonmi"
+			},
+			"date": "2026-12-30T17:16:58.132Z",
+			"content": "<p>You're absolutely right.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:mxmtax3ombozlbrejwqahtqj/app.bsky.feed.post/3n5voe3gr7223",
+			"parentId": "at://did:plc:bs6iajvbfi3qflp2b4oas5nk/app.bsky.feed.post/3n5vobjjp6c2w",
+			"url": "https://bsky.app/profile/l422y.com/post/3n5voe3gr7223",
+			"author": {
+				"name": "Larry Williamson (L422Y)",
+				"url": "https://bsky.app/profile/l422y.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:mxmtax3ombozlbrejwqahtqj/bafkreic4yyxlvszilyw32xjiyqy3wgi56gzhd5knwtcj4zpscv3d4urlae"
+			},
+			"date": "2026-12-30T17:17:16.197Z",
+			"content": "<p>there's been a lot of compromised accounts from 2024 that were idle for years and suddenly started doing AI-esque replies</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n5vomngz6k23",
+			"parentId": "at://did:plc:xn2qgs4cqoakflnlzlvgsmzw/app.bsky.feed.post/3n5vodk7kjk2p",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n5vomngz6k23",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-30T17:22:03.514Z",
+			"content": "<p>i deserve this</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:bs6iajvbfi3qflp2b4oas5nk/app.bsky.feed.post/3n5vozrno5k27",
+			"parentId": "at://did:plc:mxmtax3ombozlbrejwqahtqj/app.bsky.feed.post/3n5voe3gr7223",
+			"url": "https://bsky.app/profile/990000.bsky.social/post/3n5vozrno5k27",
+			"author": {
+				"name": "990000",
+				"url": "https://bsky.app/profile/990000.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:bs6iajvbfi3qflp2b4oas5nk/bafkreidnmolqsxip7epijzarkdaif6o43rrrlcj7hihzd6wr56qpqmocey"
+			},
+			"date": "2026-12-30T17:29:24.131Z",
+			"content": "<p>I'm reading this one weird account right now that has no obvious tells and the person that's supposed to be behind it looks like a very “not-online” person and yet there are so many posts that reek of a very “online” person. Totally reminds me of Terminator.</p>\n<img src=\"https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bs6iajvbfi3qflp2b4oas5nk/bafkreif5jl7bwrl7ic5gm5k4errr264ur7voixybi5e6cwwuitix4ipiqy\" alt=\"Screenshot from Terminator 2, where a terminator on a phone in a kitchen impersonates a human woman\">",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:dxbmien5xsrkov5yhywgc4zu/app.bsky.feed.post/3n5vpboj2xc2m",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/stevanfreeborn.com/post/3n5vpboj2xc2m",
+			"author": {
+				"name": "Stevan",
+				"url": "https://bsky.app/profile/stevanfreeborn.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:dxbmien5xsrkov5yhywgc4zu/bafkreigbyxt7bqvl3rmkeog6jifgjdsyxiena37kjpxlhis6vatsgzwc6u"
+			},
+			"date": "2026-12-30T17:33:49.271Z",
+			"content": "<p>Yeah definitely had a bit of an influx recently</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:xpchjovbk6sxl3bv74z7cs54/app.bsky.feed.post/3n5vpmc72sc23",
+			"parentId": "at://did:plc:bs6iajvbfi3qflp2b4oas5nk/app.bsky.feed.post/3n5vobjjp6c2w",
+			"url": "https://bsky.app/profile/zachleat.com/post/3n5vpmc72sc23",
+			"author": {
+				"name": "Zach Leatherman",
+				"url": "https://bsky.app/profile/zachleat.com",
+				"avatarUrl": "bafkreie4yypxcxrte6shppdo6glzt-Qi98YxUtBg8x.webp"
+			},
+			"date": "2026-12-30T17:39:45.462Z",
+			"content": "<p>yeah there are some notable tone tells, for sure.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:u245ppickxm7kcu4s2cam5qm/app.bsky.feed.post/3n5vppmj3zs2z",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/hejchristian.com/post/3n5vppmj3zs2z",
+			"author": {
+				"name": "Christian Alder",
+				"url": "https://bsky.app/profile/hejchristian.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:u245ppickxm7kcu4s2cam5qm/bafkreibfblj7zohxpdzx4qnlvsbpiopuazopq3lh3rzh4li4cwfnmw7msa"
+			},
+			"date": "2026-12-30T17:41:36.940Z",
+			"content": "<p>Unfortunately, yeah :( Especially so when I mention certain words, such as anything 'productivity'-related.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:k644h4rq5bjfzcetgsa6tuby/app.bsky.feed.post/3n5vpvww6ap2c",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/natalie.sh/post/3n5vpvww6ap2c",
+			"author": {
+				"name": "midwest emo fan",
+				"url": "https://bsky.app/profile/natalie.sh",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:k644h4rq5bjfzcetgsa6tuby/bafkreibjnhqfhangwgwam5msfpqu64qazduai7n25ttiiihnttcgeabnua"
+			},
+			"date": "2026-12-30T17:45:09.062Z",
+			"content": "<p>i really like this labeller which tags labeled/unlabeled bots:</p>\n<p><a href=\"https://bsky.app/profile/bottags.bsky.social\">https://bsky.app/profile/bottags.bsky.social</a></p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:k644h4rq5bjfzcetgsa6tuby/app.bsky.feed.post/3n5vq32wgyp27",
+			"parentId": "at://did:plc:k644h4rq5bjfzcetgsa6tuby/app.bsky.feed.post/3n5vpvww6ap2c",
+			"url": "https://bsky.app/profile/natalie.sh/post/3n5vq32wgyp27",
+			"author": {
+				"name": "midwest emo fan",
+				"url": "https://bsky.app/profile/natalie.sh",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:k644h4rq5bjfzcetgsa6tuby/bafkreibjnhqfhangwgwam5msfpqu64qazduai7n25ttiiihnttcgeabnua"
+			},
+			"date": "2026-12-30T17:48:00.936Z",
+			"content": "<p>i hope bsky eventually takes a position on unlabeled bots. it's really really annoying</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:4o6o6re5hrzy4v5acedmufj4/app.bsky.feed.post/3n5vqkllf6s2e",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/cthos.dev/post/3n5vqkllf6s2e",
+			"author": {
+				"name": "Cthos",
+				"url": "https://bsky.app/profile/cthos.dev",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:4o6o6re5hrzy4v5acedmufj4/bafkreicm4q4nnexbtsyym466ur5g2merz74is6z7emgtf7yiyld7r3cg34"
+			},
+			"date": "2026-12-30T17:56:41.935Z",
+			"content": "<p>Hmmm. Zach. *nods*</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:ym6n47hhl23xcx3hi7qncbh4/app.bsky.feed.post/3n5vs5vznh22q",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/clarissep.com/post/3n5vs5vznh22q",
+			"author": {
+				"name": "Clarisse",
+				"url": "https://bsky.app/profile/clarissep.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:ym6n47hhl23xcx3hi7qncbh4/bafkreigthb3kkgsxrk6oygjerrsnrew55xztxxxru27gs2qrw7ebygpjim"
+			},
+			"date": "2026-12-30T18:25:24.164Z",
+			"content": "<p>i keep finding new unlabeled bots yeah</p>",
+			"via": "bluesky"
+		}
+	],
+	"counts": {
+		"likes": 20,
+		"comments": 8,
+		"via": "bluesky"
+	}
+}
