@@ -181,11 +181,89 @@
 			"date": "2026-12-30T18:25:24.164Z",
 			"content": "<p>i keep finding new unlabeled bots yeah</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:3xuyghenhq3ch5x6et6zgkxq/app.bsky.feed.post/3n5vw2x2p2s2u",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/kamranicus.com/post/3n5vw2x2p2s2u",
+			"author": {
+				"name": "Kamran Ayub",
+				"url": "https://bsky.app/profile/kamranicus.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:3xuyghenhq3ch5x6et6zgkxq/bafkreiawr2li33flttjbmbq7wgpzdwajdux4v5ywmcvtwjtr3owhcyllku"
+			},
+			"date": "2026-12-30T19:35:19.552Z",
+			"content": "<p>It's not a vibe, it's happening all the time. Telltales are usually easy to spot but esp when the account itself is AI related lol is a dead giveaway</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:3xuyghenhq3ch5x6et6zgkxq/app.bsky.feed.post/3n5vwgmffyc2u",
+			"parentId": "at://did:plc:3xuyghenhq3ch5x6et6zgkxq/app.bsky.feed.post/3n5vw2x2p2s2u",
+			"url": "https://bsky.app/profile/kamranicus.com/post/3n5vwgmffyc2u",
+			"author": {
+				"name": "Kamran Ayub",
+				"url": "https://bsky.app/profile/kamranicus.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:3xuyghenhq3ch5x6et6zgkxq/bafkreiawr2li33flttjbmbq7wgpzdwajdux4v5ywmcvtwjtr3owhcyllku"
+			},
+			"date": "2026-12-30T19:41:51.019Z",
+			"content": "<p>Me and <a href=\"https://bsky.app/profile/did:plc:uwprcu7ukllekyxyvfu4kgvi\">@erikonarheim.com</a> scour the TypeScript feed and I monitor my follows closely. This year there's been a massive increase in slop replied and posts. I read AI prose enough to immediately tell, if they haven't done any tweaking to their Claudespeak.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:h4qem3f3cz6yvs3r3xvs634g/app.bsky.feed.post/3n5vyi4j5ss2n",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/kyleshevl.in/post/3n5vyi4j5ss2n",
+			"author": {
+				"name": "Kyle Shevlin (he/him)",
+				"url": "https://bsky.app/profile/kyleshevl.in",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:h4qem3f3cz6yvs3r3xvs634g/bafkreibtqcvpmu7362jx2vux6orvuv46qzqc52r2tagun4twi2kzvfxfau"
+			},
+			"date": "2026-12-30T20:18:28.956Z",
+			"content": "<p>I see them and I’m like, “Those are words, but those are not relevant thoughts or even complete sentences”</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:uwprcu7ukllekyxyvfu4kgvi/app.bsky.feed.post/3n5w6o4pw3k2y",
+			"parentId": "at://did:plc:3xuyghenhq3ch5x6et6zgkxq/app.bsky.feed.post/3n5vwgmffyc2u",
+			"url": "https://bsky.app/profile/erikonarheim.com/post/3n5w6o4pw3k2y",
+			"author": {
+				"name": "Erik Onarheim",
+				"url": "https://bsky.app/profile/erikonarheim.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:uwprcu7ukllekyxyvfu4kgvi/bafkreifnuyomska7ftxzw4m2vts7j2vbwsem6d7vxyts5zhxdpvj6biqam"
+			},
+			"date": "2026-12-30T22:09:12.957Z",
+			"content": "<p>I wonder if folks think we cant tell... PST we 100% can tell if it's been generated</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:clni6g4jifkpo4crjqgee47c/app.bsky.feed.post/3n5wbzhl5722x",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/lukas.grebe.me/post/3n5wbzhl5722x",
+			"author": {
+				"name": "Lukas",
+				"url": "https://bsky.app/profile/lukas.grebe.me",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:clni6g4jifkpo4crjqgee47c/bafkreifnypxumxrpyg4k6j7vyhproksc5tgusg5cx2chmodb3wex7py6ly"
+			},
+			"date": "2026-12-30T23:09:14.657Z",
+			"content": "<p>You‘re absolutly right, and here’s where it gets interesting: it’s not just LLMs, it’s Humans looking to leverage social media. And honestly it’s rare for me to type this out as I go. Really a testament to how much I read from LLMs.</p>",
+			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:3xuyghenhq3ch5x6et6zgkxq/app.bsky.feed.post/3n5wdenphtk2u",
+			"parentId": "at://did:plc:uwprcu7ukllekyxyvfu4kgvi/app.bsky.feed.post/3n5w6o4pw3k2y",
+			"url": "https://bsky.app/profile/kamranicus.com/post/3n5wdenphtk2u",
+			"author": {
+				"name": "Kamran Ayub",
+				"url": "https://bsky.app/profile/kamranicus.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:3xuyghenhq3ch5x6et6zgkxq/bafkreiawr2li33flttjbmbq7wgpzdwajdux4v5ywmcvtwjtr3owhcyllku"
+			},
+			"date": "2026-12-30T23:33:23.934Z",
+			"content": "<p>This is a skill though because when we first started, Erik would put an article or link we would feature, then I'd look and be like bruh this is ENTIRELY LLM-generated, it's not a human writing this, we're not featuring this. We want to elevate actual community contributions, and LLMs are not that.</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 20,
-		"comments": 8,
+		"likes": 36,
+		"comments": 11,
 		"via": "bluesky"
 	}
 }

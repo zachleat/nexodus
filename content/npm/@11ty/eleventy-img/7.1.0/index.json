@@ -1,6 +1,7 @@
 {
 	"counts": {
-		"cdnHits": 9517,
+		"downloads": 1326764,
+		"cdnHits": 9523,
 		"via": "npm"
 	}
 }
