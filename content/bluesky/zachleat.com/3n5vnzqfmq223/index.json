@@ -259,11 +259,24 @@
 			"date": "2026-12-30T23:33:23.934Z",
 			"content": "<p>This is a skill though because when we first started, Erik would put an article or link we would feature, then I'd look and be like bruh this is ENTIRELY LLM-generated, it's not a human writing this, we're not featuring this. We want to elevate actual community contributions, and LLMs are not that.</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:g56hkfbztwzfmmbzjayhbmyd/app.bsky.feed.post/3n5wmcbb66k2u",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/waltercoots.bsky.social/post/3n5wmcbb66k2u",
+			"author": {
+				"name": "Walter Coots",
+				"url": "https://bsky.app/profile/waltercoots.bsky.social",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:g56hkfbztwzfmmbzjayhbmyd/bafkreihmndanzuy77gslffk7u5ut72so7p7fdmggovqoc7asyqeothudny"
+			},
+			"date": "2026-12-31T02:13:07.448Z",
+			"content": "<p>Y’all get replies?</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 36,
-		"comments": 11,
+		"likes": 39,
+		"comments": 12,
 		"via": "bluesky"
 	}
 }
