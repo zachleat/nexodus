@@ -272,11 +272,24 @@
 			"date": "2026-12-31T02:13:07.448Z",
 			"content": "<p>Y’all get replies?</p>",
 			"via": "bluesky"
+		},
+		{
+			"id": "at://did:plc:a4vhrpia4dxoz6hmmkllhyry/app.bsky.feed.post/3n5x6w6gfgc2j",
+			"parentId": 0,
+			"url": "https://bsky.app/profile/jackharner.com/post/3n5x6w6gfgc2j",
+			"author": {
+				"name": "Jack Harner 🚀 Web Developer",
+				"url": "https://bsky.app/profile/jackharner.com",
+				"avatarUrl": "https://cdn.bsky.app/img/avatar/plain/did:plc:a4vhrpia4dxoz6hmmkllhyry/bafkreia2iobj6g2ka36np2djk3fcjh6devcq5kxhnxqtuj3cs7gtg2m6pe"
+			},
+			"date": "2026-12-31T07:46:22.917Z",
+			"content": "<p>You're absolutely right — More responses seem to be coming from LLMs.</p>\n<p>🫠😂</p>",
+			"via": "bluesky"
 		}
 	],
 	"counts": {
-		"likes": 39,
-		"comments": 12,
+		"likes": 40,
+		"comments": 13,
 		"via": "bluesky"
 	}
 }
