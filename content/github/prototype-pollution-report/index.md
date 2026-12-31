@@ -12,7 +12,7 @@ metadata:
   uuid: 11ty/import::github::zachleat/prototype-pollution-report
   type: github
   url: https://github.com/zachleat/prototype-pollution-report
-  importHash: e4609f2f42df0980
+  importHash: ad0c06d1d6da6849
 ---
 # Prototype Pollution Report
 
@@ -24,7 +24,7 @@ Compares `npm audit` results over time for each framework's official packages. R
 
 Ecosystems are defined in `frameworks.js` as npm orgs (optionally narrowed by a `match` pattern) plus `include`/`exclude` lists. Deprecated, placeholder (`0.0.0`), nightly/edge/canary and platform-binary packages are skipped.
 
-Past dates are point-in-time: packages resolve with `npm install --before`, and only advisories published by that date count (publish dates from OSV.dev, cached in `data/advisories.json`).
+Past dates are point-in-time: packages resolve with `npm install --before`, and only advisories published by that date count (publish dates from OSV.dev, cached in `data/advisories.json`). Deprecated counts use today's status even for past dates, because npm doesn't record when a package was deprecated.
 
 Ecosystem installs use `--legacy-peer-deps` because official packages' peer ranges conflict; core packages are also audited alone with their required peers installed.
 
